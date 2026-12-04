@@ -13,9 +13,14 @@ on:
 jobs:
   build_ipa:
     name: Build Unsigned IPA (Sideload)
-    runs-on: macos-15-intel
+    runs-on: macos-26
 
     steps:
+      - name: Setup Xcode 26.4
+        uses: maxim-lobanov/setup-xcode@ed7a3b1fda3918c0306d1b724322adc0b8cc0a90
+        with:
+          xcode-version: '26.4'
+
       - name: Checkout repository
         uses: actions/checkout@v4
 
