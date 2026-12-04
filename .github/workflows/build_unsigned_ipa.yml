@@ -25,6 +25,9 @@ jobs:
       - name: Add iOS target to Rust
         run: rustup target add aarch64-apple-ios
 
+      - name: Prepare Config.xcconfig
+        run: cp Unstoppable/Unstoppable/Configuration/Config.template.xcconfig Unstoppable/Unstoppable/Configuration/Config.xcconfig
+
       - name: Build unsigned .app
         run: |
           xcodebuild build \
@@ -32,6 +35,7 @@ jobs:
             -scheme "${{ inputs.scheme || 'Development' }}" \
             -configuration Release \
             -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
             -derivedDataPath build/DerivedData \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
