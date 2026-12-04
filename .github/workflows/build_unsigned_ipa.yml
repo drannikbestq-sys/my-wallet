@@ -1,6 +1,8 @@
 name: Build Unsigned IPA
 
 on:
+  push:
+    branches: [ master ]
   workflow_dispatch:
     inputs:
       scheme:
@@ -27,7 +29,7 @@ jobs:
         run: |
           xcodebuild build \
             -workspace Wallet.xcworkspace \
-            -scheme "${{ inputs.scheme }}" \
+            -scheme "${{ inputs.scheme || 'Development' }}" \
             -configuration Release \
             -sdk iphoneos \
             -derivedDataPath build/DerivedData \
