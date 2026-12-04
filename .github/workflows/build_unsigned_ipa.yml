@@ -1,0 +1,51 @@
+name: Build Unsigned IPA
+
+on:
+  workflow_dispatch:
+    inputs:
+      scheme:
+        description: 'Xcode scheme (Development or Production)'
+        required: true
+        default: 'Development'
+
+jobs:
+  build_ipa:
+    name: Build Unsigned IPA (Sideload)
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Rust and Cargo
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Add iOS target to Rust
+        run: rustup target add aarch64-apple-ios
+
+      - name: Build unsigned .app
+        run: |
+          xcodebuild build \
+            -workspace Wallet.xcworkspace \
+            -scheme "${{ inputs.scheme }}" \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY=""
+
+      - name: Package Payload into IPA
+        run: |
+          mkdir -p build/Payload
+          APP_PATH=$(find build/DerivedData/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -n 1)
+          cp -R "$APP_PATH" build/Payload/
+          cd build
+          zip -r Unstoppable-unsigned.ipa Payload
+
+      - name: Upload Unstoppable-unsigned.ipa
+        uses: actions/upload-artifact@v4
+        with:
+          name: Unstoppable-unsigned-ipa
+          path: build/Unstoppable-unsigned.ipa
+          retention-days: 14

@@ -1,0 +1,2820 @@
+"button.ok" = "ОК";
+"button.apply" = "Применить";
+"button.cancel" = "Отменить";
+"button.close" = "Закрыть";
+"button.confirm" = "Подтвердить";
+"button.continue" = "Продолжить";
+"button.done" = "Готово";
+"button.back" = "Назад";
+"button.reset" = "Сбросить";
+"button.import" = "Импорт";
+"button.next" = "Далее";
+"button.delete" = "Удалить";
+"button.replace" = "Заменить";
+"button.share" = "Поделиться";
+"button.paste" = "Вставить";
+"button.gallery" = "Галерея";
+"button.resend" = "Отправить повторно";
+"button.restore" = "Восстановить";
+"button.copy" = "Копировать";
+"button.copy_error" = "Скопировать ошибку";
+"button.retry" = "Повторить";
+"button.report" = "Пожаловаться";
+"button.add" = "Добавить";
+"button.approve" = "Разрешить";
+"button.revoke" = "Отменить";
+"button.reject" = "Отклонить";
+"button.connect" = "Подключиться";
+"button.save" = "Сохранить";
+"button.create" = "Создать";
+"button.send" = "Отправить";
+"button.sign" = "Подписать";
+"button.i_understand" = "Я понимаю";
+"button.understood" = "Понятно";
+"button.select" = "Выбрать";
+"button.later" = "Позже";
+"button.test" = "Тест";
+
+"alert" = "Предупреждение";
+"alert.copied" = "Скопировано";
+"alert.saved" = "Сохранено";
+"alert.saved_to_icloud" = "Сохранено в iCloud";
+"alert.no_internet" = "Нет интернета";
+"alert.wrong_amount" = "Неправильная сумма";
+"alert.no_fee" = "Неверная комиссия";
+"alert.warning" = "Внимание";
+"alert.notice" = "Уведомление";
+"alert.error" = "Ошибка";
+"alert.unknown_error" = "Неизвестная ошибка";
+"alert.success_action" = "Готово";
+"alert.restored" = "Восстановлено";
+"alert.success" = "Успешно";
+
+"alert.added_to_watchlist" = "Добавлено в избранное";
+"alert.removed_from_watchlist" = "Удалить из избранного";
+"alert.added_to_wallet" = "Добавлено в кошелек";
+"alert.removed_from_wallet" = "Удалено из кошелька";
+"alert.already_added_to_wallet" = "Уже добавлено в кошелек";
+"alert.not_supported_yet" = "Ещё не поддерживается";
+"alert.created" = "Создан";
+"alert.imported" = "Импортировано";
+"alert.wallet_added" = "Кошелек добавлен";
+"alert.deleted" = "Удалено";
+"alert.waiting_for_session" = "Ожидание cессии";
+"alert.try_again" = "Попробовать ещё раз";
+"alert.disconnecting" = "Отсоединение";
+"alert.disconnected" = "Отсоединено";
+"alert.connected" = "Подключено";
+"alert.enabling" = "Идет активация";
+"alert.enabled_coins" = "Включено ещё %@ монет";
+"alert.preparing" = "Подготовка";
+"alert.sending" = "Отправка";
+"alert.sent" = "Отправлено";
+"alert.swapping" = "Обмен";
+"alert.swapped" = "Обмен выполнен";
+"alert.approving" = "Разрешение";
+"alert.approved" = "Разрешено";
+"alert.revoking" = "Отмена";
+"alert.revoked" = "Отменен";
+"alert.cant_recognize" = "Не удалось распознать";
+"alert.change_wallet" = "Смените кошелёк";
+"alert.not_founded" = "Не найдено.";
+
+"alert.fee_too_low" = "Комиссия слишком низкая";
+"alert.rbf_not_Enabled" = "RBF (Replace-By-Fee) не активирован";
+"alert.unable_to_replace" = "Не удается заменить";
+"alert.already_replaced" = "Уже заменены";
+
+"alert.fetched_from_keychain" = "Получить пароль из Связки ключей";
+
+"alert_card.title.critical" = "Предупреждение!";
+"alert_card.title.caution" = "Внимание!";
+
+"placeholder.search" = "Поиск";
+
+"status" = "Статус";
+"connecting" = "Подключение...";
+"online" = "Доступен";
+"offline" = "Не доступен";
+"confirm" = "Подтвердить";
+"connect" = "Подключиться";
+"price" = "Цена";
+"value" = "Значение";
+"note" = "Примечание";
+
+"version" = "Версия %@";
+
+"n/a" = "Нет данных";
+
+"sync_error" = "Ошибка синхронизации. Повторите попытку.";
+
+"number.thousand" = "%@ тыс.";
+"number.million" = "%@млн";
+"number.billion" = "%@млрд";
+"number.trillion" = "%@трлн";
+"number.quadrillion" = "%@квдрлн";
+
+"selector.any" = "Любое";
+"selector.none" = "None";
+
+"face_id" = "Face ID";
+"touch_id" = "Touch ID";
+
+"auto_lock.immediate" = "Немедленно";
+"auto_lock.minute1" = "1 минута";
+"auto_lock.minute5" = "5 минут";
+"auto_lock.minute15" = "15 минут";
+"auto_lock.minute30" = "30 минут";
+"auto_lock.hour1" = "1 час";
+
+"powered_by" = "Работает на %@";
+
+"filter.all" = "Все";
+
+"not_activated" = "Не активирован";
+
+// Access Camera
+
+"access_camera.message" = "Доступ приложения к камере запрещён. Разрешить его можно в настройках.";
+"access_camera.not_supported" = "Ваше устройство не поддерживает сканирование кода с предмета. Пожалуйста, используйте устройство с камерой.";
+"access_camera.settings" = "Настройки";
+
+// Restore
+
+"restore.title" = "Импорт кошелька";
+"restore.advanced" = "Доп. настройки";
+"restore.suggestions" = "Здесь появятся предложения слов";
+"restore.mnemonic.placeholder" = "Введите фразу восстановления";
+"restore.private_key.placeholder" = "Введите приватный ключ EVM или TRON, секретный ключ Stellar, корневой ключ BIP32 или расширенный приватный ключ аккаунта";
+"restore.private_key.invalid_key" = "Неверный ключ";
+"restore_error.mnemonic_word_count" = "Неверное количество слов. Должно быть от 12 до 24 слов. Вы ввели: %@";
+"restore.checksum_error" = "Неверная контрольная сумма";
+"restore.input.passphrase" = "Кодовая фраза (необязательно)";
+"restore.wallet.passphrase_description" = "Введите кодовую фразу, которую вы использовали при создании этой фразы восстановления. Импорт существующего кошелька с новой кодой фразой создаст совершенно новый кошелек.";
+"restore.warning.non_recommended.description" = "Похоже, этот кошелек использует нестандартный символ в списке мнемонических слов и/или парольной фразе. Если вы не видите баланс или транзакции, пожалуйста, прочтите подробности ниже.\n\nПОЖАЛУЙСТА НАЖМИТЕ, ЧТОБЫ ПОЛУЧИТЬ БОЛЬШЕ ИНФОРМАЦИИ";
+"restore.error.non_standard.description" = "Это нестандартный кошелек.\n\nНАЖМИТЕ, ЧТОБЫ ПОЛУЧИТЬ БОЛЬШЕ ИНФОРМАЦИИ";
+
+"restore.error.non_standard.link" = "Нажмите для подробной информации";
+
+"restore.select_key_type" = "Выберите сеть";
+"restore.select_key_type.evm" = "Сети EVM";
+"restore.select_key_type.evm.description" = "Ethereum, Arbitrum, Optimism ...";
+"restore.select_key_type.trc" = "TRON";
+"restore.select_key_type.trc.description" = "Только сеть TRON.";
+
+
+// Restore Type
+
+"restore_type.recovery.title" = "Фраза восстановления";
+"restore_type.private_key.title" = "из Приватного Ключа";
+"restore_type.passkey.title" = "Через Passkey";
+"restore_type.passkey_smart.title" = "из Passkey (Smart Account)";
+"send.fee.transfer" = "Комиссия за перевод";
+"send.fee.activation" = "Комиссия за активацию";
+"send.fee.includes_activation" = "Первая отправка активирует кошелёк GasFree в сети.";
+"restore_type.backup.title" = "из резервной копии";
+
+"restore_type.recovery.description" = "Импортировать кошелёк с помощью фразы восстановления.";
+"restore_type.private_key.description" = "Импортировать кошелёк с помощью приватного ключа.";
+"restore_type.passkey.description" = "Восстановите кошелёк с помощью устройства и учётной записи iCloud.";
+"restore_type.passkey_smart.description" = "Восстановите кошелёк Smart Account с помощью вашего passkey.";
+"restore_type.backup.description" = "Восстановите кошелёк из файла резервной копии на вашем устройстве или в облаке.";
+
+// Restore Cloud
+
+"restore.cloud.title" = "Резервные копии";
+"restore.cloud.description" = "Выберите резервную копию для восстановления кошелька или импортируйте её из Файлов на вашем устройстве.";
+"restore.cloud.empty" = "Резервные копии не найдены.";
+"restore.cloud.full" = "Полная";
+
+"restore.cloud.password.placeholder" = "Пароль резервной копии";
+"restore.cloud.password.description" = "Введите пароль для этого файла резервной копии, чтобы восстановить данные.";
+
+"restore.near_account.title" = "Аккаунт NEAR";
+"restore.near_account.description" = "Эта фраза восстановления управляет несколькими аккаунтами NEAR. Выберите, какой использовать в этом кошельке.";
+"restore.near_account.search_failed" = "Не удалось найти аккаунты, связанные с этой фразой восстановления. Повторите попытку, введите имя аккаунта или используйте аккаунт по умолчанию.";
+"restore.near_account.default_account" = "Аккаунт по умолчанию";
+"restore.near_account.use_default" = "Использовать аккаунт по умолчанию";
+"restore.near_account.enter_name" = "Ввести имя аккаунта";
+"restore.near_account.other_keys_warning" = "У этого аккаунта есть и другие ключи с полным доступом. Их владельцы могут вывести средства или отключить доступ вашей фразы восстановления.";
+"restore.near_account.contract_warning" = "На этом аккаунте развёрнут смарт-контракт. В зависимости от кода он может выводить средства аккаунта. Продолжайте, только если знаете, что он делает.";
+"restore.near_account.access_lost" = "У этой фразы восстановления больше нет доступа к этому аккаунту. Возможно, его удалили в другом кошельке.";
+"restore.near_account_name.title" = "Имя аккаунта";
+"restore.near_account_name.description" = "Введите аккаунт NEAR, которым управляет эта фраза восстановления, например alice.near.";
+"restore.near_account_name.invalid" = "Недопустимое имя аккаунта NEAR";
+"restore.near_account_name.not_found" = "Такого аккаунта не существует";
+"restore.near_account_name.no_access" = "У этой фразы восстановления нет полного доступа к этому аккаунту";
+"restore.near_account_name.check_failed" = "Не удалось проверить аккаунт. Повторите попытку.";
+
+// Coin Settings
+
+"coin_settings.title" = "Настройки блокчейна";
+"coin_settings.bitcoin_cash_coin_type.title.type0" = "Legacy";
+"coin_settings.bitcoin_cash_coin_type.title.type145" = "CashAddress";
+"sync_mode.hybrid" = "Гибрид";
+"sync_mode.from_blockchain" = "Блокчейн %@";
+"blockchain_settings.description" = "Выберите формат адреса для токена.";
+"blockchain_settings.footer" = "Следуйте рекомендованному варианту, если не уверены. Правильный формат должен быть выбран при восстановлении существующего кошелька.";
+
+// Coin Platforms
+
+"coin_platforms.native" = "Нативный";
+
+// Copy Warning
+
+"copy_warning.title" = "Риск копирования";
+"copy_warning.description" = "В качестве меры безопасности мы рекомендуем не использовать действие копирования.";
+"copy_warning.dont_copy" = "Не копировать";
+"copy_warning.i_will_risk_it" = "Я рискую";
+
+// Recovery Phrase
+
+"recovery_phrase.title" = "Фраза восстановления";
+"recovery_phrase.warning" = "Никогда не делитесь этим ключом с кем-либо. Команда поддержки кошелька %@ никогда не будет запрашивать его.";
+"recovery_phrase.tap_to_show" = "Нажмите, чтобы показать фразу восстановления";
+"recovery_phrase.passphrase" = "Кодовая фраза";
+
+// EVM Private Key
+
+"evm_private_key.title" = "Приватный ключ EVM";
+"evm_private_key.tap_to_show" = "Нажмите, чтобы показать приватный ключ";
+
+"tron_private_key.title" = "Приватный ключ Tron";
+"tron_private_key.tap_to_show" = "Нажмите, чтобы показать приватный ключ";
+
+// Stellar Secret Key
+
+"stellar_secret_key.title" = "Секретный ключ Stellar";
+"stellar_secret_key.tap_to_show" = "Нажмите, чтобы показать секретный ключ";
+
+// Monero Key
+
+"monero_public_key.title" = "Публичные ключи Monero";
+"monero_private_key.title" = "Приватные ключи Monero";
+"monero_private_key.tap_to_show" = "Нажмите, чтобы показать приватный ключ";
+"monero.key_types" = "Тип";
+
+// Extended Key
+
+"extended_key.bip32_root_key" = "BIP32 Root ключ";
+"extended_key.account_extended_private_key" = "Расширенный приватный ключ аккаунта";
+"extended_key.account_extended_public_key" = "Расширенный публичный ключ аккаунта";
+"extended_key.purpose" = "Назначение";
+"extended_key.blockchain" = "Блокчейн";
+"extended_key.account" = "Аккаунт";
+"extended_key.account.description" = "Это настройка для опытных пользователей. Если вы пытаетесь импортировать кошелёк (через расширенный закрытый ключ) или список транзакций (через расширенный открытый ключ), вам необходим аккаунт 0.";
+"extended_key.tap_to_show" = "Нажмите, чтобы показать extended private key";
+
+// Backup
+
+"backup.title" = "Фраза восстановления";
+"backup.description" = "Запишите эти слова в правильном порядке и храните их в безопасном месте";
+"backup.tap_to_show" = "Нажмите, чтобы показать фразу восстановления";
+"backup.passphrase" = "Кодовая фраза";
+"backup.verify" = "Подтвердить";
+"backup.verified" = "Подтверждено";
+
+// Backup Verify Words
+
+"backup_verify_words.title" = "Подтвердить";
+"backup_verify_words.description" = "Выберите два запрошенных слова из вашей фразы восстановления кошелька";
+"backup_verify_words.incorrect_word" = "Неверное слово";
+
+// Backup Prompt
+
+"backup_prompt.title" = "Создайте резервную копию кошелька";
+"backup_prompt.description" = "Без резервной копии потеря телефона означает безвозвратную потерю ваших средств. Восстановить их невозможно.";
+"backup_prompt.backup_manual" = "Ручное резервное копирование";
+"backup_prompt.backup_manual.description" = "Запишите вашу фразу восстановления";
+"backup_prompt.backup_cloud" = "Резерв. копирование в iCloud";
+"backup_prompt.backup_cloud.description" = "Зашифровано, синхронизировано между устройствами";
+"backup_prompt.remind_later" = "Напомнить позже";
+
+// Backup to iCloud
+
+"backup.cloud.name.error.empty" = "Имя резервной копии не должно быть пустым";
+"backup.cloud.name.error.already_exist" = "Имя резервной копии уже существует!";
+"backup.cloud.name.error.invalid_characters" = "Имя содержит недопустимые символы";
+"backup.cloud.name.placeholder" = "Название";
+
+"backup.cloud.password.placeholder" = "Пароль";
+"backup.cloud.password.confirm.placeholder" = "Подтвердить";
+
+"backup.cloud.password.error.empty_passphrase" = "Пароль не может быть пустым";
+"backup.cloud.password.error.minimum_requirement" = "Не менее 8 символов, включая одну заглавную букву, одну строчную букву, одну цифру и один символ";
+"backup.cloud.password.error.invalid_password" = "Неверный пароль";
+"backup.cloud.password.error.invalid_backup" = "Резервная копия повреждена";
+"backup.cloud.password.confirm.error.doesnt_match" = "Пароли не совпадают";
+"backup.cloud.cant_delete_file" = "Не удается удалить из iCloud";
+"backup.cloud.no_access.title" = "Доступ к iCloud";
+"backup.cloud.no_access.description" = "Для создания резервной копии необходимо предоставить доступ к iCloud памяти.";
+
+// Errors
+
+"error.send.self_transfer" = "Отправка самому себе невозможна";
+"error.send.in_progress" = "Выполняется отправка. Попробуйте снова через некоторое время.";
+"error.send_binance.memo_required" = "При отправке транзакции получателю необходимо заполнить поле мемо";
+"error.send_binance.only_digits_allowed" = "Поле мемо должно содержать только цифры";
+
+// Balance
+
+"balance.title" = "Кошелек";
+"balance.send" = "Отправить";
+"balance.swap" = "Обмен";
+"balance.receive" = "Получить";
+"balance.chart" = "График";
+"balance.scan" = "QR-код";
+"balance.copy_address" = "Скопировать адрес";
+"balance.coin_info" = "Инфо";
+"balance.hide_coin" = "Скрыть";
+"balance.rate_per_coin" = "%@ за %@";
+"balance.syncing" = "Идет синхронизация...";
+"balance.confirming" = "Подтверждение";
+"balance.searching" = "Поиск транзакций...";
+"balance.connecting" = "Подключение...";
+"balance.stopped" = "Остановлено";
+"balance.downloading_sapling" = "Загрузка...";
+"balance.watch_wallet" = "Просмотр кошелька";
+"balance.watch_wallet.typed" = "%@ кошелёк наблюдения";
+
+"balance.add_wallet" = "Добавить кошелёк";
+"balance.no_tokens" = "Здесь нет токенов. Добавьте один, чтобы начать.";
+
+"balance.searching.count" = "%@ tx";
+"balance.remaining" = "Осталось блоков - %@";
+"balance.synced_through" = "до %@";
+"balance.sort.header" = "Сортировка";
+"balance.sort.valueHighToLow" = "Баланс";
+"balance.sort.az" = "Название";
+"balance.sort.price_change" = "по изменению цены (%)";
+
+"balance_error.change_source" = "Изменить источник";
+"balance_error.sync_error" = "Ошибка синхронизации";
+"balance_error.sync_error.description.with_source" = "Не удалось получить данные из текущего источника. Вы можете повторить попытку или переключиться на другой источник синхронизации.";
+"balance_error.sync_error.description.without_source" = "Не удалось получить данные из текущего источника. Пожалуйста, попробуйте позже.";
+"lost_accounts.warning_title" = "Ошибка связки ключей iOS";
+"lost_accounts.warning_message" = "Из-за ошибки iOS Keychain не удалось получить доступ к следующим кошелькам:\n\n%@\n\nОбычно проблему решает перезапуск приложения. Если ошибка сохраняется, вы можете удалить эти кошельки из приложения и восстановить их заново.";
+
+// Token Balance Page
+"balance.token.locked" = "Заблокировано";
+"balance.token.locked.stellar.description" = "Сеть Stellar блокирует 1 XLM для активации кошелька и 0,5 XLM в качестве резерва для каждого активированного в кошельке токена.";
+"balance.token.locked.stellar.description.wallet_activation" = "Активация кошелька:";
+"balance.token.locked.xrp.description" = "XRP Ledger блокирует 1 XRP для активации кошелька и 0,2 XRP в качестве резерва для каждой доверительной линии или другого объекта, принадлежащего вашему кошельку. Резерв освобождается при удалении объекта.";
+"balance.token.locked.xrp.other_objects" = "Другие объекты (%@)";
+"balance.token.xrp.account_not_activated" = "Этот счёт ещё не активирован. Первый депозит должен быть не менее 1 XRP; сеть отклоняет меньшие платежи.";
+"balance.token.locked.info.title" = "TimeLock";
+"balance.token.locked.info.description" = "Отправитель отправил эти средства с временной блокировкой, которая истекает в указанную дату.\n\nНе волнуйтесь, полученные биткоины уже принадлежат вам, но до истечения срока блокировки вы не сможете потратить их в сети Bitcoin.";
+"balance.token.not_relayed" = "Трансляция";
+"balance.token.not_relayed.info.title" = "Передача";
+"balance.token.not_relayed.info.description" = "Транзакция, содержащая эту сумму, транслирована, но еще не принята сетью";
+"balance.token.transparent" = "Transparent";
+"balance.token.transparent.info.title" = "Transparent баланс";
+"balance.token.transparent.info.description" = "У вас есть ZEC, находящийся на transparent адресе. Чтобы использовать его в Unstoppable, необходимо выполнить shielding для полной приватности.";
+"balance.token.transparent.detected.title" = "Обнаружен Transparent ZEC";
+"balance.token.transparent.detected.description" = "У вас есть ZEC, находящийся на transparent адресе. Чтобы использовать его в Unstoppable, необходимо выполнить shielding для полной приватности.";
+"balance.token.shield" = "Shield";
+"balance.token.migration.required" = "Требуется миграция";
+"transactions.migrate" = "Мигрировать";
+"transactions.migrate.to_ironwood" = "в Ironwood";
+"balance.token.migration.detected.title" = "Миграция пула ZEC";
+"balance.token.migration.detected.description" = "Zcash has upgraded to a new shielded pool. Your shielded balance must be migrated to that new pool to remain fully anonymous in future transactions.
+\n\nPlease note that migration transactions aren’t fully anonymous and expose the amounts involved.
+\n\nTo maintain high level of privacy you may consider using VPN or TOR when making migration transactions.";
+"balance.token.migrate" = "Мигрировать";
+"error.zcash.migration_failed" = "Миграцию не удалось завершить. Средства не были потеряны — вы можете попробовать позже.";
+"error.zcash.sync_stalled" = "Синхронизация остановилась. Потяните вниз, чтобы повторить.";
+"error.zcash.sync_required" = "Дождитесь окончания синхронизации кошелька и попробуйте снова.";
+"zcash.migration.warning.title" = "Публично видимая сумма";
+"zcash.migration.warning" = "Перемещение средств между пулами требует, чтобы мигрируемая сумма была публично видна в блокчейне. Отправитель, получатель и ваши адреса остаются конфиденциальными.";
+"zcash.shielding" = "Shielding ZEC";
+
+"balance.token.receive_address" = "Адрес получателя";
+"balance.token.account.inactive.description" = "Транзакции появятся после активации";
+
+// Account switcher
+
+"switch_account.title" = "Переключить кошелек";
+"switch_account.wallets" = "Кошельки";
+"switch_account.watch_wallets" = "Просмотр кошелька";
+
+// Release notes
+
+"release_notes.title" = "Что нового";
+"release_notes.follow_us" = "Мы в соцсетях";
+
+// Deposit
+
+"deposit.receive_coin" = "Получить %@";
+"deposit.zcash.title" = "Тип адреса";
+"deposit.zcash.header" = "Выберите, как вы хотите получать Zcash.";
+"deposit.address_type.unified" = "Защищённый";
+"deposit.address_type.unified.description" = "Используйте для личных и приватных переводов между кошельками.";
+"deposit.address_type.transparent" = "Transparent";
+"deposit.address_type.transparent.description" = "Используйте для получения от бирж или сервисов, которые не поддерживают унифицированные адреса.";
+
+"deposit.address" = "Адрес";
+"receive_alert.not_backed_up_description" = "Вам нужно сделать резервную копию %@ перед получением %@.";
+"receive_alert.any_coins.not_backed_up_description" = "Вам нужно сделать резервную копию %@ перед тем, как вы сможете получить любые монеты.";
+"deposit.no_adapter.error" = "Не удается предоставить адрес";
+
+"deposit.address_format" = "Формат";
+"deposit.address_network" = "Сеть";
+"deposit.trustline" = "Trustline";
+"deposit.trustline.not_activated" = "Не активировано";
+"deposit.activate" = "Активировать";
+
+"deposit.amount" = "Сумма";
+"deposit.set_amount" = "Установить сумму";
+"deposit.enter_amount" = "Введите сумму";
+
+"deposit.copy_address" = "Копировать";
+"deposit.share_address" = "Поделиться";
+
+"deposit.not_active" = "Не активен";
+"deposit.not_active.title" = "TRON не активирован";
+"deposit.not_active.tron_description" = "Для активации TRON требуется не менее 1 TRX.\n\nПока wallet не активирован, токены могут поступать, но их балансы могут не отображаться.";
+"deposit.not_active.view_address" = "Посмотреть мой адрес";
+"deposit.stellar.inactive_asset.title" = "Активировать токен";
+"deposit.stellar.inactive_asset.description" = "Чтобы получить %@, необходимо активировать токен. Сеть Stellar требует установить доверительную линию (trustline) для каждого токена. Без этого ваш кошелёк не сможет принять %@ — транзакция будет отклонена, и средства не будут доставлены.";
+"deposit.xrp.inactive_asset.description" = "Чтобы получить %@, необходимо активировать токен. XRP Ledger требует доверительную линию для каждого токена, которая блокирует 0,2 XRP вашего баланса, пока она существует. Без неё ваш кошелёк не сможет получить %@ – транзакция будет отклонена и средства не будут доставлены.";
+
+"deposit.used_addresses.title" = "Использованные адреса";
+"deposit.used_addresses.description" = "%@ адресов изменены для повышения конфиденциальности и безопасности. Ниже приведен список использованных адресов в этом кошельке.";
+
+"receive_used_addresses.external" = "Адреса для получения";
+"receive_used_addresses.change" = "Адрес-сдача";
+
+"deposit.subaddresses.title" = "Субадреса";
+"deposit.subaddresses.description" = "Используйте субадреса, чтобы управлять несколькими уникальными адресами в одном кошельке - это удобнее и надёжнее для вашей конфиденциальности.";
+"deposit.subaddresses.transactions_count" = "Транзакций: %@";
+
+"deposit.warning" = "Только совместимые с сетью токены. Другие будут потеряны.";
+"deposit.warning.watch_account" = "Этот адрес - адрес наблюдаемого аккаунта";
+
+"receive_network_select.title" = "Сеть";
+"receive_network_select.description" = "Выберите сеть и получите адрес для получения.";
+
+"receive_address_format_select.title" = "Формат адреса";
+"receive_address_format_select.description" = "Выберите формат адреса для получения вашего адреса.";
+"receive_address_format_select.bitcoin.bottom_description" = "Формат Native SegWit предпочтителен в Биткойне для повышения пропускной способности и безопасности. Все форматы адресов (Taproot, SegWit, Legacy) могут использоваться взаимозаменяемо для получения BTC независимо от формата адреса отправителя, что обеспечивает бесперебойные транзакции между различными типами монет.";
+"receive_address_format_select.bitcoin_cash.bottom_description" = "Формат Cash Address предпочтителен для получения Bitcoin Cash (BCH) из-за улучшенного пользовательского опыта и совместимости. Однако, оба формата адреса могут использоваться взаимозаменяемо для получения BCH, независимо от формата адреса отправителя.";
+
+"blockchain_type.recommended" = " (рекомендовано)";
+
+// Address
+
+"address.title" = "Введите адрес";
+
+// Send
+
+"send.title" = "Отправить %@";
+"send.send" = "Отправить";
+"send.tab.standard" = "Обычная";
+"send.tab.private" = "Приватная";
+"send.tab.cross_pay" = "Cross Pay";
+"send.no_assets" = "У вас нет активов для отправки.";
+"send.amount_placeholder" = "Сумма";
+"send.address_placeholder" = "На адрес";
+"send.address_or_domain_placeholder" = "Адрес или домен";
+"send.fee" = "Комиссия";
+"send.network_fee" = "Комиссия";
+"send.estimated_fee" = "Предполагаемая комиссия";
+"send.max_fee" = "Макс. комиссия";
+"send.max_fee.info" = "Максимальная комиссия, которую пользователь может заплатить за отправку транзакции в сети.";
+"send.duration.hours" = "%d ч.";
+"send.duration.minutes" = "%d мин.";
+"send.available_balance" = "Доступный баланс";
+"send.max_button" = "Макс.";
+"send.next_button" = "Далее";
+"send.error.invalid" = "Неверно";
+"send.error.invalid_blockchain" = "Недействительный блокчейн";
+"send.error.invalid_token" = "Недействительный токен";
+"send.error.address" = "Адрес";
+"send.hodler_locktime" = "TimeLock";
+"send.hodler_locktime_hour" = "1 час";
+"send.hodler_locktime_month" = "1 месяц";
+"send.hodler_locktime_half_year" = "6 месяцев";
+"send.hodler_locktime_year" = "1 год";
+"send.hodler_locktime_off" = "Выкл.";
+"send.hodler_error.unsupported_address" = "TimeLock работает только при отправке на платёжные адреса, начинающиеся с 1... (также известных как BIP44 адреса)";
+"send.fee_info.title" = "Комиссия";
+"send.fee_info.description" = "При отправке транзакции нужно заплатить сетевую комиссию. Чем загруженнее сеть, тем выше комиссия.\n\n%@ предлагает оптимальную комиссию, чтобы транзакция подтвердилась за разумное время. Это значение можно увеличить или уменьшить.\n\nСлишком низкая комиссия может привести к тому, что транзакция надолго останется в ожидании или будет отклонена. Для более быстрого подтверждения укажите комиссию выше.";
+"send.transaction_inputs_outputs_info.title" = "Вводы / выводы транзакций";
+"send.transaction_inputs_outputs_info.description" = "Большинство транзакций Bitcoin, а также транзакций в подобных криптовалютах, включая Bitcoin Cash, Dash и Litecoin, создают два выхода. Один выход - это сумма, которая идет получателю, а другой - это выход сдачи, который возвращается отправителю. Способ, которым большинство кошельков строят транзакции, делает легким понимание третьей стороной, какой из выходов отправляется получателю, а какой - сдача, возвращаемая отправителю. Поскольку выход, возвращаемый отправителю, затем используется в будущих транзакциях, становится явным соединение между этими двумя транзакциями.\n\nКошелек %@ реализует меры для усиления защиты от попыток установить, какой выход идет куда.\n\nДля пользователей %@ доступны два варианта:";
+"send.transaction_inputs_outputs_info.shuffle.title" = "1. Перемешать";
+"send.transaction_inputs_outputs_info.shuffle.description" = "Порядок выхода транзакций меняется случайным образом в каждой транзакции. Иногда изменение может быть первым выводом, иногда - вторым. Если пользователь доверяет разработчику приложения, то рекомендуем использовать этот вариант.";
+"send.transaction_inputs_outputs_info.deterministic.title" = "2. Детерминированный";
+"send.transaction_inputs_outputs_info.deterministic.description" = "Существует широко признанный стандарт для упорядочивания выходов транзакции, известный как BIP69. В открытых кошельках этот стандарт обеспечивает, чтобы пользователи кошелька не должны были полагаться на то, как разработчики приложения реализуют упорядочивание выходов. Поскольку этот стандарт относительно новый, не многие кошельки его уже реализовали. В результате, на блокчейне в некоторых случаях можно узнать, отправлена ли транзакция из кошелька, который использует этот стандарт или нет.";
+"send.select_all" = "Выбрать все";
+"send.unselect_all" = "Снять выделение";
+"send.balance.available" = "Доступно: %@";
+"send.balance.clear" = "Очистить";
+
+"send.confirmation.title" = "Подтвердить отправку";
+"send.confirmation.you_send" = "Вы отправляете";
+"send.confirmation.transfer" = "Перевод";
+"send.confirmation.to" = "Кому";
+"send.confirmation.from" = "От";
+"send.confirmation.own" = "Свой";
+"send.confirmation.contact_name" = "Имя контакта";
+"send.confirmation.memo" = "Мемо";
+"send.confirmation.memo_placeholder" = "Мемо";
+"send.memo.public_warning" = "Это примечание будет публичным в блокчейне.";
+"send.memo.private_warning" = "Эта заметка будет опубликована в блокчейне в зашифрованном виде.";
+"send.memo.local_warning" = "Это примечание будет сохранено только на вашем телефоне.";
+"send.memo.too_long" = "Заметка слишком длинная";
+"send.xrp.destination_tag" = "Тег назначения";
+"send.xrp.destination_tag.title" = "Тег назначения";
+"send.xrp.destination_tag.info" = "Биржи и некоторые сервисы требуют тег назначения для зачисления вашего депозита. Тег является открытым в реестре.";
+"send.xrp.destination_tag.required" = "Этот адрес требует тег назначения. Платежи без тега отклоняются.";
+"send.xrp.destination_tag.invalid" = "Тег назначения должен быть целым числом от 0 до 4294967295.";
+"send.xrp.destination_tag.conflict" = "Тег назначения не совпадает с тегом в адресе.";
+"send.xrp.address_error.network_mismatch" = "Неверная сеть: этот адрес относится к другой сети XRP.";
+"send.xrp.activation.reserve_note" = "Активация блокирует %@ в качестве резерва в вашем кошельке. Резерв освобождается, если доверительная линия удаляется позже.";
+"send.xrp.activation.insufficient_balance" = "У вас недостаточно доступного XRP для покрытия резерва доверительной линии и комиссии сети.";
+"send.near.receiver_registration" = "Регистрация получателя";
+"send.near.receiver_registration.info" = "Контракт токена взимает разовый депозит за регистрацию получателя, у которого ещё не было этого токена.";
+"send.near.storage_deposit_too_high" = "Этот токен требует необычно большой депозит для регистрации получателя и может быть мошенническим.";
+"send.near.storage_deposit_changed" = "Комиссия за регистрацию получателя изменилась. Проверьте новую комиссию и отправьте снова.";
+"send.near.not_full_access_key" = "У этой фразы восстановления только ограниченный доступ к этому аккаунту, отправлять средства она не может.";
+"send.near.previous_transaction_pending" = "Предыдущая транзакция ещё в ожидании. Проверьте историю транзакций, прежде чем отправлять снова.";
+"send.near.rejected" = "Сеть отклонила эту транзакцию. Ничего не отправлено.";
+"send.confirmation.fee" = "Комиссия";
+"send.confirmation.fee_sponsored" = "Спонсировано";
+"send.confirmation.fee_paid_in" = "Оплачено в %@";
+"send.confirmation.aa_first_deploy" = "Первая транзакция развернёт контракт смарт-аккаунта.";
+"send.fee.estimated" = "Сетевая комиссия";
+"send.fee.max_required" = "Максимально необходимо";
+"send.fee.includes_activation_approval" = "Включает разовую активацию кошелька и одобрение paymaster";
+"send.fee.includes_approval" = "Включает одобрение paymaster";
+"send.confirmation.time_lock" = "TimeLock";
+"send.confirmation.replace_by_fee" = "Изменить комиссию";
+"send.confirmation.replaced_transactions" = "Замененные транзакции";
+"send.confirmation.input" = "Ввод";
+"send.confirmation.comment" = "Комментарий";
+"send.confirmation.action" = "Действие";
+"send.confirmation.status" = "Статус";
+"send.confirmation.status.failed" = "Не удалось";
+"send.confirmation.send_to_own" = "Транзакция будет отправлена на собственный адрес";
+"send.confirmation.send_to_shielded" = "На ваш shielded адрес";
+"send.confirmation.operation" = "Операция";
+"send.confirmation.transaction_xdr" = "Транзакция XDR";
+
+"send.confirmation.edit_fee" = "Изменить комиссию";
+"send.confirmation.transaction_nonce" = "Nonce транзакции";
+
+"send.confirmation.failed_to_fetch_data" = "Не удалось получить данные";
+"send.confirmation.refresh" = "Обновить";
+"send.confirmation.refreshing" = "Перезагрузка";
+"send.confirmation.slide_to_send" = "Проведите для отправки";
+"send.confirmation.shield_title" = "Подтвердить shielding";
+"send.confirmation.slide_to_shield" = "Проведите для shielding";
+"send.confirmation.sending" = "Отправка";
+"send.confirmation.unexpected_error" = "Непредвиденная ошибка";
+"send.confirmation.unexpected_error.text" = "При отправке транзакции произошла ошибка. Пожалуйста, попробуйте ещё раз или скопируйте код ошибки и обратитесь в службу поддержки.";
+
+"send.confirmation.slide_to_approve" = "Проведите для разрешения";
+"send.confirmation.slide_to_revoke" = "Проведите чтобы отозвать";
+
+"send.confirmation.slide_to_resend" = "Отправить повторно";
+"send.confirmation.slide_to_cancel" = "Отменить транзакцию";
+"send.confirmation.resend" = "Отправить повторно";
+"send.confirmation.speed_up" = "Ускорить";
+"send.confirmation.cancel" = "Отменить транзакцию";
+"send.confirmation.nonce" = "Memo";
+"send.confirmation.method" = "Метод";
+"send.confirmation.replace_by_fee.disabled" = "Выкл.";
+"send.amount_error.balance" = "Недостаточно средств";
+"send.address_error.own_address" = "Отправка %@ на собственный адрес не разрешена. Пожалуйста, введите другой адрес получателя.";
+"send.amount_error.maximum_amount" = "Максимальная сумма %@";
+"send.amount_error.minimum_amount" = "Мин. сумма %@";
+"send.amount_error.minimum_amount.title" = "Минимальная сумма";
+"send.amount_error.minimum_amount.description" = "Минимальная сумма должна быть %@";
+"send.amount_warning.coin_needed_for_fee" = "Рассмотрите возможность оставить %@ на балансе, чтобы иметь возможность оплачивать будущие транзакции.";
+"send.stellar.no_trustline.title" = "Нет trustline для актива";
+"send.stellar.no_trustline.description" = "У аккаунта получателя не установлен trustline для отправляемого актива.";
+
+"send.fee_settings.amount_error.balance.title" = "Недостаточный баланс";
+"send.fee_settings.amount_error.balance" = "Текущий баланс %@ ниже суммы, необходимой для обработки этой транзакции, включая комиссию за транзакцию.";
+
+"send.fee_settings.stuck_warning.title" = "Внимание! Транзакция может застрять в сети";
+"send.fee_settings.stuck_warning" = "Транзакция может застрять в сети или будет отклонена.";
+"send.fee_settings.fee_error.title" = "Ошибка комиссии";
+"send.fee_settings.too_low" = "Ставка комиссии слишком низкая.";
+"send.fee_settings.fee_rate_unavailable" = "Ставка комиссии недоступна. Пожалуйста, проверьте ставки комиссии вручную";
+
+"send.unspent_outputs" = "UTxOs";
+"send.unspent_outputs.auto" = "Авто";
+"send.unspent_outputs.description" = "Вручную выберите, какие монеты потратить в транзакции.";
+"send.unspent_outputs.send_to" = "Отправить";
+"send.unspent_outputs.change" = "Изменить";
+
+"approve.confirmation.you_approve" = "Вы разрешаете";
+"approve.confirmation.you_revoke" = "Вы отменяете";
+"approve.confirmation.spender" = "Покупатель";
+
+"send.enter_amount" = "Введите сумму";
+"send.token_not_enabled" = "Токен не включен";
+"send.token_syncing" = "Синхронизация токенов";
+"send.token_not_synced" = "Токен не синхронизирован";
+"send.insufficient_balance" = "Недостаточный баланс";
+"send.shield_coin" = "Shield %@ для отправки";
+"send.continue_anyway" = "Всё равно продолжить";
+
+"send.address.enter_address" = "Введите адрес";
+"send.address.invalid_address" = "Неверный адрес";
+"send.address.recent" = "Недавние";
+"send.address.contacts" = "Контакты";
+"send.address.checking" = "Проверка";
+"send.address.check.clear" = "Чисто";
+"send.address.check.detected" = "Обнаружено";
+"send.address.check.disabled" = "Выкл.";
+"send.address.risky.title" = "Рискованный адрес!";
+"send.address.risky.description" = "Вы собираетесь отправить средства на адрес с высоким уровнем риска. Продолжение может привести к потере средств или другим угрозам безопасности. Продолжая, вы принимаете потенциальные риски. Вы уверены, что хотите продолжить?";
+"send.address.phishing_check" = "Phishing Check";
+"send.address.phishing_check.subtitle" = "Обнаруживает подозрительные адреса перед подтверждением перевода.";
+"send.address.phishing.description" = "Анализирует указанный адрес назначения на предмет потенциальных рисков фишинга.\n\nЧисто: Подозрительная активность не обнаружена.\n\nОбнаружено: Похоже, кто-то пытается обманом заставить вас отправить средства на неверный адрес. Не продолжайте, если вы не полностью уверены в правильности адреса. Рассмотрите возможность сначала отправить небольшую тестовую транзакцию.";
+"send.address.phishing.caution.title" = "Обнаружен фишинговый адрес!";
+"send.address.phishing.caution.description" = "Введенный вами адрес может быть мошенническим. Мошенники часто изменяют первые и последние символы. Внимательно проверьте полный адрес перед отправкой во избежание потерь.";
+"send.address.sanction_check" = "Sanction Check";
+"send.address.sanction_check.subtitle" = "Проверяет, подпадает ли адрес под санкционные ограничения.";
+"send.address.sanction.description" = "Проверяет, подпадает ли адрес получателя под международные санкции, используя данные Chainalysis.com.\n\nЧисто: Санкции не обнаружены.\n\nОбнаружено: Потенциальный юридический риск. Транзакции с этим адресом могут быть ограничены или незаконны в определенных юрисдикциях.";
+"send.address.sanction.caution.title" = "Санкционный адрес!";
+"send.address.sanction.caution.description" = "Введенный вами адрес помечен как санкционный. Транзакции на этот адрес могут привести к потерям или другим рискам. Пожалуйста, проверьте данные получателя перед продолжением.";
+"send.address.blacklist_check" = "Blacklist Check";
+"send.address.blacklist_check.subtitle" = "Проверяет адрес по базам данных мошенничества и высокого риска.";
+"send.address.blacklist.description" = "Проверяет, числится ли адрес назначения в официальных или неофициальных черных списках.\n\nЧисто: Отметок в черных списках нет.\n\nОбнаружено: Адрес внесен в черный список и может быть связан с юридическими рисками или угрозами безопасности. Продолжайте с осторожностью. Многие криптовалютные биржи ограничивают пользователей, которые вносят или выводят средства с кошельков, взаимодействовавших с адресами из черных списков. Имейте это в виду.";
+"send.address.blacklist.caution.title" = "Адрес в черном списке!";
+"send.address.blacklist.caution.description" = "Введенный вами адрес помечен как находящийся в черном списке. Транзакции на этот адрес могут привести к потерям или другим рискам. Пожалуйста, проверьте данные получателя перед продолжением.";
+
+// Private Send
+
+"private_send.tab.caution.title" = "Приватная отправка";
+"private_send.tab.caution.text" = "Приватная отправка скрывает прямую связь в блокчейне между вашим адресом и получателем с помощью конфиденциального посредника.";
+"private_send.amount_caption" = "Сумма, которую получит получатель";
+"private_send.unavailable" = "Приватная отправка недоступна";
+"private_send.memo_unavailable" = "Memo недоступен при включённой Приватной отправке";
+
+"private_send.fee" = "Комиссия за приватную отправку";
+"private_send.fee.info" = "Эта комиссия покрывает стоимость приватной обработки вашей транзакции. Она взимается в дополнение к сетевой комиссии и зависит от суммы отправки.";
+"private_send.reserved_amount" = "Зарезервированная сумма";
+"private_send.reserved_amount.info" = "Дополнительная сумма временно резервируется для покрытия возможных изменений цены во время обработки вашей транзакции. Неиспользованная часть возвращается на ваш кошелёк отдельной транзакцией после завершения отправки.";
+"private_send.estimated_time" = "Расчётное время получения";
+
+"private_send.commit_failed" = "Не удалось настроить приватную отправку. Попробуйте снова.";
+
+"private_send.caution.title" = "Приватная отправка";
+"private_send.caution.below_minimum %@" = "Для приватной отправки получатель должен получить не менее %@.";
+"private_send.caution.above_maximum %@" = "Приватная отправка поддерживает не более %@.";
+"private_send.caution.insufficient_balance %@" = "Для этой приватной отправки необходимо %@ в вашем кошельке, включая комиссии.";
+"private_send.caution.no_route" = "В данный момент нет доступного приватного маршрута для этого токена и суммы.";
+"private_send.caution.exact_output_unsupported" = "Этот маршрут не может гарантировать точную сумму получения.";
+"private_send.caution.provider_suspended" = "Провайдер приватной отправки временно недоступен.";
+"private_send.caution.network_error" = "Не удалось связаться с провайдером приватной отправки. Проверьте подключение и попробуйте снова.";
+"private_send.caution.token_unsupported" = "Приватная отправка больше не доступна для этого токена.";
+"private_send.caution.attachment_unsupported" = "Этот приватный маршрут требует тег транзакции, который этот кошелёк не может прикрепить. Приватная отправка недоступна для этого токена.";
+"private_send.caution.amount_adjusted" = "Сумма была скорректирована для покрытия комиссий и больше не соответствует котировке приватной отправки. Уменьшите сумму и попробуйте снова.";
+"private_send.caution.buffer_unknown" = "Указанная комиссия — это верхняя оценка; итоговая стоимость может быть ниже.";
+
+// Donate
+
+"donate.list.title" = "Пожертвовать с помощью";
+"donate.list.get_address" = "Получить адрес для пожертвования";
+"donate.list.get_address.title" = "Адреса";
+"donate.title" = "Пожертвовать %@";
+"donate.support.description" = "С вашей поддержкой мы вместе сможем сделать это приложение еще лучше!";
+"donate.support.bottom_description" = "Или выберите монету для пожертвования";
+
+// CoinSelector
+
+"choose_coin.title" = "Выберите токены";
+
+// Swap
+
+"swap.title" = "Обмен";
+"swap.tab.standard" = "Обычный";
+"swap.tab.private" = "Приватный";
+"swap.private.caution.title" = "Приватный обмен";
+"swap.private.caution.text" = "Приватный обмен распределяет полученную сумму между несколькими адресами, что затрудняет отслеживание движения средств.";
+"swap.private.recipients.title" = "Получатели";
+"swap.private.recipients.description" = "Добавьте адреса получателей и выберите, как полученная сумма будет распределена между ними.";
+"swap.private.duplicate_addresses.title" = "Повторяющиеся адреса";
+"swap.private.duplicate_addresses.text" = "Использование одного и того же адреса снижает конфиденциальность разделения.";
+"swap.private.invalid_split.title" = "Недопустимое разделение";
+"swap.private.invalid_split.text" = "Провайдер не поддерживает такое соотношение разделения. Измените разделение, чтобы продолжить.";
+"swap.private.address" = "Адрес %d";
+"swap.private.enter_addresses" = "Введите адреса";
+"swap.token_select.popular_tokens" = "Популярные токены";
+"swap.token_select.your_tokens" = "Ваши токены";
+"swap.token_select.top_tokens" = "Топ токены";
+"swap.token_select.recent" = "Недавний поиск";
+"swap.you_pay" = "Вы платите";
+"swap.estimated" = "приблизительно";
+"swap.balance" = "Баланс";
+"swap.you_get" = "Вы получите";
+"swap.token" = "Выбрать";
+"swap.advanced_settings" = "Настройки обмена";
+"swap.proceed_button" = "Далее";
+"swap.approve.title" = "Разрешение обмена";
+"swap.approve.description" = "Вы должны предоставить разрешение смарт-контракту для обмена заданным токеном от вашего имени. Это разрешение устанавливает сумму, которую может использовать смарт-контракт. Это не влияет на ваш баланс, но требует небольшой комиссии для выполнения транзакции на подтверждение.\n\nХотя это можно сделать по мере необходимости перед каждой сделкой, более дешево предварительно разрешить большую сумму для будущих сделок.";
+"swap.approve.amount_error.already_approved" = "У вас уже есть разрешение на эту сумму";
+"swap.approving_button" = "Разрешение...";
+"swap.revoking_button" = "Отмена...";
+"swap.not_available_button" = "Баланс n/a";
+"swap.button_error.insufficient_balance" = "Недостаточный баланс";
+"swap.switch_provider.title" = "Сервис обмена";
+"swap.amount_type.coin" = "Токен";
+
+"swap.price" = "Цена";
+"swap.estimate_short" = "(прим)";
+
+"swap.rate_not_available" = "Цена недоступна";
+"swap.route" = "Маршрут";
+"token_selector.select" = "Выбрать";
+"swap.quoting" = "Котировка";
+"swap.select_token_in" = "Выберите токен для обмена";
+"swap.select_token_out" = "Выберите токен для получения";
+"swap.no_providers" = "Нет маршрутов";
+"swap.suggested_path.no_quotes_available" = "Нет доступных предложений";
+"swap.suggested_path.text" = "Вы можете сначала %@, а затем %@ на %@.";
+"swap.suggested_path.text.part" = "обменять %@ на %@";
+"swap.enter_amount" = "Введите сумму";
+"swap.no_quotes" = "Нет предложений";
+"swap.deposit_address" = "Адрес для депозита";
+"swap.deposit_memo" = "Мемо для депозита";
+"swap.error.invalid_swap_memo" = "В мемо свопа отсутствует действительный получатель.";
+"swap.error.memo_recipient_mismatch" = "Получатель в мемо свопа не совпадает с выбранным получателем.";
+"swap.token_not_enabled" = "Токен не включен";
+"swap.enable_coin" = "Включить %@";
+"swap.shield_coin" = "Shield %@ для обмена";
+"swap.token_not_synced" = "Токен не синхронизирован";
+"swap.insufficient_balance" = "Недостаточный баланс";
+
+"swap.quotes.providers" = "Маршруты";
+"swap.quotes.best_price" = "Лучшая цена";
+"swap.quotes.sort.title" = "Сортировка";
+"swap.quotes.sort.best_rate" = "Лучший курс";
+"swap.quotes.sort.best_time" = "Самый быстрый";
+
+"swap.quotes.providers.risk_levels.title" = "Оценка маршрута";
+"swap.quotes.providers.risk_levels.description" = "Эти оценки показывают, как каждый маршрут обрабатывает свопы и проверки транзакций.";
+"swap.quotes.providers.risk_levels.excellent" = "Отличный";
+"swap.quotes.providers.risk_levels.good" = "Хороший";
+"swap.quotes.providers.risk_levels.fair" = "Приемлемый";
+"swap.quotes.providers.risk_levels.excellent.description" = "Прямое исполнение в блокчейне. Без проверок и заморозок. Автоматический возврат средств при неудачном свопе.";
+"swap.quotes.providers.risk_levels.good.description" = "Транзакции автоматически проверяются перед завершением. При обнаружении проблемы своп отклоняется, а средства возвращаются.";
+"swap.quotes.providers.risk_levels.fair.description" = "Некоторые транзакции могут потребовать дополнительной верификации. При обнаружении проблемы средства, как правило, возвращаются автоматически.";
+
+"swap.provider.score" = "Оценка маршрута";
+"swap.provider.swap_time" = "Время свапа";
+
+
+"swap.allowance" = "Разрешение";
+"swap.allowance.description" = "Сумма, которую биржа может потратить от имени пользователя при выполнении обмена токенов. Для осуществления фактической операции обмена необходимо предварительно установить достаточное разрешение для последующей транзакции.";
+"swap.pending_allowance" = "Ожидающие разрешения";
+"swap.approve" = "Разрешить";
+"swap.approving" = "Разрешение";
+"swap.activate_asset" = "Активировать %@ в сети Stellar";
+"swap.allowance_error" = "Ошибка разрешения";
+"swap.revoke" = "Отменить";
+"swap.revoking" = "Отмена";
+"swap.revoke_warning" = "Вы можете обменять %@, или вы должны отменить и разрешить новую сумму";
+
+"swap.unlock.title" = "Разрешить";
+"swap.unlock.description" = "Предоставьте разрешение смарт-контракту на торговлю токенами от вашего имени, указав разрешенную сумму. Это не влияет на ваш баланс, но влечет за собой небольшую комиссию за разрешение.\n\nПредварительное разрешение более высокой суммы для будущих сделок экономически выгоднее по сравнению с разрешением по запросу.";
+"swap.unlock.unlimited" = "Безлимит";
+
+"swap.price_impact" = "Отклонение от рын. цены";
+"swap.price_impact.info" = "Ожидаемое отклонение цены от отображаемой. Обычно увеличивается с ростом суммы обмена.";
+"swap.high_price_impact" = "Высокое отклонение цены";
+"swap.recipient" = "Получатель";
+"swap.recipient.error.transparent_zcash_required" = "Выбранный провайдер может доставить только на прозрачный (t-) адрес Zcash";
+"swap.recipient.error.shielded_zcash_required" = "Здесь можно использовать только защищённый (u- или zs-) адрес Zcash";
+"swap.external_recipient.description" = "Кошелёк, который получит обменянные средства.";
+"swap.slippage" = "Отклонение от курса";
+"swap.swapped_time" = "Время свопа";
+"swap.swapped_time.info" = "Это расчётное время, необходимое для завершения свопа и получения ваших средств. Фактическое время может быть короче или длиннее в зависимости от состояния сети, подтверждений транзакций и выбранного маршрута свопа.";
+
+"swap.affiliate_fee" = "Партнерская плата";
+"swap.liquidity_fee" = "Плата за ликвидность";
+"swap.outbound_fee" = "Исходящая комиссия";
+"swap.total_fee" = "Итоговая комиссия";
+
+"swap.aml" = "AML";
+"swap.aml.risk.title" = "Внимание!";
+"swap.aml.risk.description" = "Для этой транзакции были выявлены потенциальные риски. В процессе обработки ваши средства могут быть отклонены или ограничены. Пожалуйста, выберите другого провайдера.";
+"swap.aml.risk.button" = "Выбрать другого провайдера";
+"swap.aml.undefined.description" = "Не удалось завершить проверку рисков для этой транзакции. Если вы продолжите, этот обмен может столкнуться с задержками, отклонением или ограничениями в процессе обработки.";
+"swap.aml.undefined.button" = "Продолжить с риском";
+"swap.aml.connection.title" = "Проблема с подключением";
+"swap.aml.connection.description" = "Не удалось получить ответ. Пожалуйста, попробуйте снова.";
+"swap.aml.connection.button" = "Повторить";
+
+// Swap options
+
+"swap_options.title" = "Варианты обмена";
+"swap_options.description" = "Политика Apple App Store больше не позволяет предоставлять доступ к сервисам обмена внутри приложения кошелька. Чтобы выполнить обмен, вы можете воспользоваться следующими вариантами:";
+
+// Swap Terms
+
+"swap.terms.title" = "Условия обмена";
+"swap.terms.description" = "Чтобы продолжить, подтвердите согласие с каждым пунктом.";
+"swap.terms.risk_of_restrictions" = "Риск ограничений";
+"swap.terms.risk_of_restrictions.description" = "Некоторые маршруты могут отклонять свопы или ограничивать доступ к вашим средствам. Ознакомьтесь с %@ перед выбором маршрута.";
+"swap.terms.user_responsibility" = "Ответственность пользователя";
+"swap.terms.user_responsibility.description" = "Я ознакомился с возможными рисками и принимаю ответственность за выбор маршрута.";
+
+// Swap Advanced Settings
+
+"swap.advanced_settings.slippage" = "Допустимое отклонение";
+"swap.advanced_settings.slippage.info" = "Максимально допустимое отклонение цены для вашего обмена. При превышении этого лимита транзакция будет отменена.";
+"swap.advanced_settings.deadline" = "Срок выполнения транзакции";
+"swap.advanced_settings.deadline.footer" = "Ваша транзакция будет отменена, если она останется в ожидании дольше этого времени.";
+"swap.advanced_settings.recipient.footer" = "После операции обмена сумма будет переведена на указанный адрес";
+"swap.advanced_settings.deadline_minute" = "%@ мин!";
+"swap.advanced_settings.recipient_address" = "Адрес получателя";
+"swap.advanced_settings.recipient_address.to" = "Кому";
+"swap.advanced_settings.add_recipient_address" = "Добавить адрес получателя";
+"swap.advanced_settings.warning.unusual_slippage" = "Вашу транзакцию могут вытеснить (frontrun).";
+"swap.advanced_settings.service_fee_description" = "Комиссия за услугу обмена на платформе обычно 0.3% или 0.6%!";
+"swap.advanced_settings.error.lower_slippage" = "Ваша транзакция, скорее всего, не выполнится успешно.";
+"swap.advanced_settings.error.higher_slippage" = "Допустимая величина проскальзывания не может быть больше %@%%.";
+"swap.advanced_settings.error.invalid_address" = "Неверный адрес";
+"swap.advanced_settings.error.invalid_slippage" = "Недействительное отклонение";
+"swap.advanced_settings.error.invalid_deadline" = "Недействительный срок выполнения";
+
+"swap.service" = "Сервис";
+"swap.service.title" = "Сервис";
+
+// Swap Approving
+
+"swap.approve.subtitle" = "Обмен";
+
+// Swap Confirmation
+
+"swap.confirmation.title" = "Подтвердить";
+"swap.confirmation.quoting" = "Котировка...";
+"swap.confirmation.invalid_quote" = "Неверная котировка";
+"swap.confirmation.please_wait" = "Пожалуйста, подождите";
+"swap.confirmation.quote_expires_in" = "Срок действия котировки истекает через %@";
+"swap.confirmation.quote_expired" = "Котировка истекла";
+
+"swap.confirmation.slippage_tolerance" = "Допустимое отклонение";
+"swap.confirmation.set_recipient" = "Указать получателя";
+
+"swap.confirmation.slide_to_swap" = "Проведите для обмена";
+"swap.confirmation.swapping" = "Обмен";
+"swap.confirmation.refresh" = "Обновить";
+"swap.confirmation.commit.rate_changed" = "Цена изменилась. Проверьте обновлённую котировку и попробуйте снова.";
+"swap.confirmation.commit.refresh_required" = "Котировка истекла. Загружена новая котировка.";
+"swap.confirmation.commit.failed" = "Не удалось начать обмен. Загружена новая котировка.";
+"swap.confirmation.impact_high" = "При этом обмене вы потеряете значительную часть (%@) своих средств.";
+"swap.confirmation.impact_too_high" = "Этот обмен приведёт к большим потерям (%@) из-за очень низкой ликвидности.";
+"swap.confirmation.impact_warning" = "Важно! Вы получаете крайне невыгодную цену из-за низкой ликвидности.";
+
+"swap.confirmation.minimum_received" = "Гарантировано";
+"swap.confirmation.minimum_received.info" = "Минимальная сумма, которую вы получите после завершения обмена. Эта сумма гарантируется провайдером и не зависит от изменения цены во время обработки.";
+"swap.confirmation.maximum_sent" = "Максимальная трата";
+
+"swap.dex_info.header_allowance" = "Разрешение";
+"swap.dex_info.content_allowance" = "Сумма, которую биржа может потратить от имени пользователя при выполнении обмена токенов. Для осуществления фактической операции обмена необходимо предварительно установить достаточное разрешение для последующей транзакции.";
+"swap.dex_info.header_price_impact" = "Отклонение от рын. цены";
+"swap.dex_info.content_price_impact" = "Ожидаемое отклонение цены от указанной цены, обычно увеличивается при увеличении суммы обмена.";
+
+// Swap History
+
+"swap_history.title" = "История свопов";
+"swap_history.all" = "Все";
+"swap_history.empty" = "У вас пока нет ожидающих или завершённых свопов.";
+"swap_history.status.depositing" = "Пополнение…";
+"swap_history.status.swapping" = "Обмен…";
+
+// Swap Info
+
+"swap_info.title" = "Информация о свопе";
+"swap_info.provider" = "Маршрут";
+"swap_info.date" = "Дата";
+"swap_info.status" = "Статус";
+"swap_info.recipient" = "Получатель";
+"swap_info.view" = "Просмотр";
+"swap_info.deposit" = "Депозит %@";
+"swap_info.swap" = "Своп";
+"swap_info.receive" = "Получение %@";
+"swap_info.refund" = "Возврат %@";
+"swap_info.unknown" = "Неизвестно";
+"swap_info.request_refund" = "Запросить возврат";
+"swap_info.request_refund.description" = "Скопируйте данные запроса на возврат и свяжитесь с маршрутом свопа для запроса возврата средств.";
+"swap_info.swap_id" = "ID обмена";
+"swap_info.amount" = "Сумма";
+"swap_info.refund_address" = "Адрес возврата";
+"swap_info.copy_details" = "Скопировать данные";
+"swap_info.swap_stopped_by_provider" = "Своп остановлен маршрутом";
+"swap_info.swap_stopped_by_provider.description" = "Ваш депозит получен, но маршрут не смог завершить своп. Запросите возврат средств ниже.";
+
+"swap_info.status.not_started" = "Не начат";
+"swap_info.status.pending" = "В ожидании";
+"swap_info.status.swapping" = "Обмен";
+"swap_info.status.completed" = "Завершён";
+"swap_info.status.refunded" = "Возвращён";
+"swap_info.status.unknown" = "Неизвестно";
+"swap_info.status.failed" = "Ошибка";
+"swap_info.status.action_required" = "Требуется действие";
+"swap_info.status.signed" = "Подписан";
+"swap_info.status.expired" = "Истёк";
+
+// Market
+
+"market.title" = "Рынок";
+
+"market.global.market_cap" = "Общ. кап.";
+"market.global.volume" = "24ч объем";
+"market.global.tvl" = "TVL";
+"market.global.etf" = "ETF";
+
+"market.tab.news" = "Новости";
+"market.tab.coins" = "Монеты";
+"market.tab.watchlist" = "Избранное";
+"market.tab.vaults" = "Доход (APY)";
+"market.tab.platforms" = "Платформы";
+"market.tab.pairs" = "Пары";
+"market.tab.sectors" = "Секторы";
+
+"market.sort_by.title" = "Сортировка";
+"market.sort_by.manual" = "Вручную";
+"market.sort_by.highest_cap" = "Наивысшая кап.";
+"market.sort_by.lowest_cap" = "Наименьшая кап.";
+"market.sort_by.gainers" = "Показывают рост";
+"market.sort_by.losers" = "Теряют в цене";
+"market.sort_by.highest_volume" = "Наивысший обьем";
+"market.sort_by.lowest_volume" = "Наименьший объем";
+
+"market.top_coins.title" = "Монеты";
+"market.top_coins" = "Топ %@";
+
+"market.time_period.title" = "Период";
+"market.time_period.1d" = "1 День";
+"market.time_period.1w" = "1 Неделя";
+"market.time_period.2w" = "2 Недели";
+"market.time_period.1m" = "1 Месяц";
+"market.time_period.3m" = "3 Месяца";
+"market.time_period.6m" = "6 Месяцев";
+"market.time_period.1y" = "1 Год";
+"market.time_period.2y" = "2 Года";
+"market.time_period.3y" = "3 Года";
+"market.time_period.4y" = "4 Года";
+"market.time_period.5y" = "5 Лет";
+"market.time_period.1d.short" = "1Д";
+"market.time_period.1w.short" = "1Н";
+"market.time_period.2w.short" = "2Н";
+"market.time_period.1m.short" = "1М";
+"market.time_period.3m.short" = "3М";
+"market.time_period.6m.short" = "6М";
+"market.time_period.1y.short" = "1Г";
+"market.time_period.2y.short" = "2Г";
+"market.time_period.3y.short" = "3Г";
+"market.time_period.4y.short" = "4Г";
+"market.time_period.5y.short" = "5Л";
+
+"market.project_has_no_coin" = "У этого проекта нет токена";
+
+"market.top.section.header.see_all" = "Посмотреть всё";
+"market.top.section.header.top_gainers" = "Показывают рост";
+"market.top.section.header.top_losers" = "Теряют в цене";
+"market.top.section.header.sectors" = "Секторы";
+"market.top.section.header.news" = "Новости";
+"market.top.volume.title" = "Объем";
+"market.top.market_cap.title" = "Цена";
+"market.top.diluted_market_cap.title" = "Разводненная капитализация";
+
+"market.market_field.mcap" = "Цена";
+"market.market_field.vol" = "Объем";
+
+"market.tvl.market_field.value" = "долл.";
+"market.tvl.market_field.diff" = "Процент";
+
+"market.tvl.platform_field.all" = "Все";
+
+"market.sort_by" = "Сортировка";
+
+"market.top.title" = "Лучшие токены";
+"market.top.description" = "Топ токенов по рыночной капитализации";
+
+"market.top.highest_cap" = "Наивысшая кап.";
+"market.top.lowest_cap" = "Наименьшая кап.";
+"market.top.highest_volume" = "Наивысший обьем";
+"market.top.lowest_volume" = "Наименьший объем";
+"market.top.top_gainers" = "Показывают рост";
+"market.top.top_losers" = "Теряют в цене";
+"market.top.top_collections" = "Топ NFT коллекции";
+"market.top.floor_price" = "Цена";
+"market.top.top_market_pairs" = "Лучшие рыночные пары";
+"market.top.top_platforms" = "Топ платформы";
+"market.top.protocols" = "Протоколы: %@";
+
+"market.pairs.volume" = "Объем";
+"top_pairs.title" = "Лучшие рыночные пары";
+"top_pairs.description" = "Лучшие торговые пары по объему на каждой бирже";
+
+"top_platforms.title" = "Рейтинг платформ";
+"top_platforms.description" = "Лучшие ведущие блокчейн-платформы кумулятивного рынка проектов";
+
+"top_platform.title" = "%@ Экосистема";
+"top_platform.total_cap" = "Общ. кап.";
+
+"market.search.title" = "Поиск";
+"market.search.recent" = "Недавние";
+"market.search.popular" = "Популярные";
+
+"market_discovery.title" = "Токены";
+"market_discovery.filters" = "Фильтры";
+"market_discovery.browse_categories" = "Обзор категорий";
+"market_discovery.top_coins" = "Топ токены";
+"market_discovery.not_found" = "Ничего не найдено";
+
+"market_watchlist.empty.caption" = "Ваш список избранного пуст.";
+"market.watchlist.signals" = "Сигналы";
+"market.watchlist.empty" = "Ваш список избранного пуст";
+"market.watchlist.signals.description" = "Нижеследующие сигналы основаны на технических индикаторах ценового диапазона Боллинджера и RSI за последние приблизительно 30 дней. Эти сигналы алгоритмические и могут часто изменяться.";
+"market.watchlist.signals.strong_buy.description" = "Высокая уверенность в повышении цен";
+"market.watchlist.signals.buy.description" = "Вероятное увеличение цены в ближайшем будущем";
+"market.watchlist.signals.neutral.description" = "Нет чёткого тренда, рынок находится в равновесии";
+"market.watchlist.signals.sell.description" = "Вероятное снижение цен в ближайшем будущем";
+"market.watchlist.signals.strong_sell.description" = "Высокая вероятность снижения цены";
+"market.watchlist.signals.risky.description" = "Повышенный уровень риска, требует осторожности";
+"market.watchlist.signals.warning" = "Всегда помните о применении управления рисками, и обратите внимание, что это не финансовый совет.";
+"market.watchlist.signals.turn_on" = "Включить";
+
+"market.advanced_search.title" = "Фильтры";
+"market.advanced_search.show_results" = "Показать результаты";
+"market.advanced_search.empty_results" = "Сбросить результаты";
+"market.advanced_search.retry" = "Повторить";
+"market.advanced_search.dex_description" = "Эта настройка применяется к токенам, торгуемым на Ethereum (Uniswap DEX) и Binance Smart Chain (Pancake DEX).";
+"market.advanced_search.24h" = "24ч";
+
+"market.advanced_search.market_parameters" = "Параметры рынка";
+"market.advanced_search.network_parameters" = "Параметры сети";
+"market.advanced_search.indicators" = "Индикаторы";
+"market.advanced_search.price_parameters" = "Параметры цены";
+"market.advanced_search.choose_set" = "Выбор набора";
+"market.advanced_search.market_cap" = "Рын. капитализация";
+"market.advanced_search.volume" = "Объем торговли";
+"market.advanced_search.categories" = "Секторы";
+
+"market.advanced_search.listed_on_top_exchanges" = "Размещены на ведущих биржах";
+"market.advanced_search.good_cex_volume" = "Хороший объем CEX";
+"market.advanced_search.good_dex_volume" = "Хороший объем DEX";
+"market.advanced_search.good_distribution" = "Хорошее распределение";
+"market.advanced_search.overall_score_is_good_or_excellent" = "Общая оценка хорошая или отличная";
+
+"market.advanced_search.liquidity" = "Ликвидность DEX";
+"market.advanced_search.blockchains" = "Блокчейны";
+"market.advanced_search.signal" = "Торговый сигнал";
+"market.advanced_search.price_period" = "Ценовой период";
+"market.advanced_search.price_change" = "по изменению цены (%)";
+
+"market.advanced_search.outperformed_btc" = "Обошел BTC";
+"market.advanced_search.outperformed_eth" = "Обошел ETH";
+"market.advanced_search.outperformed_bnb" = "Обошел BNB";
+"market.advanced_search.outperformed_sp500" = "Обошел S&P500";
+"market.advanced_search.outperformed_gold" = "Обошел Золото";
+"market.advanced_search.price_close_to" = "Цена близка к";
+"market.advanced_search.price_close_to_ath" = "Цена близка к ATH";
+"market.advanced_search.price_close_to_atl" = "Цена близка к ATL";
+
+"market.advanced_search.top" = "Топ %d";
+
+"market.advanced_search.less_5_m" = "< 5млн";
+"market.advanced_search.less_10_m" = "< 10млн";
+"market.advanced_search.less_50_m" = "< 50млн";
+"market.advanced_search.less_500_m" = "< 500млн";
+"market.advanced_search.m_5_m_20" = "5млн - 20млн";
+"market.advanced_search.m_10_m_40" = "10млн - 40млн";
+"market.advanced_search.m_20_m_100" = "20млн - 100млн";
+"market.advanced_search.m_40_m_200" = "40млн - 200млн";
+"market.advanced_search.m_50_m_200" = "50млн - 200млн";
+"market.advanced_search.m_100_b_1" = "100млн - 1млрд";
+"market.advanced_search.m_200_b_1" = "200млн - 1млрд";
+"market.advanced_search.m_200_b_2" = "200млн - 2млрд";
+"market.advanced_search.m_500_b_2" = "500млн - 2млрд";
+"market.advanced_search.b_1_b_5" = "1млрд - 5млрд";
+"market.advanced_search.b_1_b_10" = "1млрд - 10млрд";
+"market.advanced_search.b_2_b_10" = "2млрд - 10млрд";
+"market.advanced_search.b_10_b_50" = "10млрд - 50млрд";
+"market.advanced_search.b_10_b_100" = "10млрд - 100млрд";
+"market.advanced_search.b_100_b_500" = "100млрд - 500млрд";
+"market.advanced_search.more_5_b" = "> 5млрд";
+"market.advanced_search.more_10_b" = "> 10млрд";
+"market.advanced_search.more_50_b" = "> 50млрд";
+"market.advanced_search.more_500_b" = "> 500млрд";
+
+"market.advanced_search.top.m_cap" = "Рын.кап.";
+"market.advanced_search.top.more_1_b" = "> $1млрд";
+"market.advanced_search.top.more_500_m" = "> $500млн";
+"market.advanced_search.top.more_250_m" = "> $250 млн";
+"market.advanced_search.top.more_100_m" = "> $100 млн";
+"market.advanced_search.top.more_25_m" = "> $25 млн";
+"market.advanced_search.top.more_10_m" = "> $10млн";
+"market.advanced_search.top.more_5_m" = "> $5млн";
+"market.advanced_search.top.more_1_m" = "> $1млн";
+
+"market.advanced_search.day" = "1 День";
+"market.advanced_search.week" = "1 Неделя";
+"market.advanced_search.week2" = "2 Недели";
+"market.advanced_search.month" = "1 Месяц";
+"market.advanced_search.month6" = "6 Месяцев";
+"market.advanced_search.year" = "1 Год";
+
+"market.advanced_search.day.short" = "24ч";
+"market.advanced_search.week.short" = "7Д";
+"market.advanced_search.month.short" = "1M";
+
+"market.advanced_search_results.title" = "Результаты";
+
+"market.global.total_market_cap.title" = "Общая капитализация";
+"market.global.total_market_cap.description" = "Общая рыночная стоимость всех криптовалют";
+
+"market.global.volume_24h.title" = "Объем торгов (24ч)";
+"market.global.volume_24h.description" = "24-часовой объем крипторынка";
+
+"market.global.defi_cap.title" = "Капитализация DeFi";
+"market.global.defi_cap.description" = "Общая рыночная стоимость проектов DeFi";
+
+"market.etf.title" = "ETF на %@";
+"market.etf.description" = "Чистый приток во все ETF на %@, включая спотовые и фьючерсные фонды.";
+"market.etf.total_net_assets" = "Общие активы";
+"market.etf.sort_by.highest_assets" = "Наивысшие активы";
+"market.etf.sort_by.lowest_assets" = "Наименьшие активы";
+"market.etf.sort_by.inflow" = "Приток";
+"market.etf.sort_by.outflow" = "Расход";
+"market.etf.period.all" = "Все";
+
+"market.market_cap.title" = "Общая капитализация";
+"market.market_cap.description" = "Общая рыночная стоимость всех криптовалют";
+"market.market_cap.market_cap" = "Рын. капитализация";
+
+"market.tvl_in_defi.title" = "TVL в DeFi";
+"market.tvl_in_defi.description" = "Всего заблокировано (TVL) в DeFi";
+"market.tvl_in_defi.tvl" = "TVL";
+"market.tvl_in_defi.multi_chain" = "Мультичейн";
+"market.tvl_in_defi.filter_by_chain" = "Сортировать по блокчейну";
+"market.tvl_in_defi.filter.all" = "Все";
+
+"market.volume.title" = "Объем";
+"market.volume.description" = "24-часовой объем крипторынка";
+"market.volume.volume" = "Объем";
+
+"market.signal.risky" = "Рискованно";
+"market.signal.strong_buy" = "Активно покупать";
+"market.signal.buy" = "Покупать";
+"market.signal.neutral" = "Нейтрально";
+"market.signal.sell" = "Продавать";
+"market.signal.strong_sell" = "Активно продавать";
+
+// Market Vaults
+
+"market.vaults.apy" = "APY %@";
+"market.vaults.tvl" = "TVL:%@";
+"market.vaults.premium.description" = "Исследуйте лучшие доходности от DeFi-стейкинга - всё в одном месте.";
+"market.vaults.premium.unlock" = "Подпишитесь";
+
+"market.vaults.filter" = "Фильтр";
+"market.vaults.filter.all_assets" = "Все активы";
+"market.vaults.filter.eth_yield" = "Доходность в ETH";
+"market.vaults.filter.usd_yield" = "Доходность в USD";
+
+"market.vaults.sort.highest_apy" = "Максимальная доходность (APY)";
+"market.vaults.sort.highest_tvl" = "Наибольший TVL";
+"market.vaults.sort.highest_apy.short" = "APY";
+"market.vaults.sort.highest_tvl.short" = "TVL";
+
+"market.vaults.chains.title" = "Блокчейны";
+"market.vaults.chains.any" = "Любое";
+"market.vaults.chains.all_chains" = "Все сети";
+"market.vaults.chains.n_chains" = "%@ Сети";
+
+// Market Vault
+
+"market.vault.apy" = "APY";
+"market.vault.tvl" = "TVL";
+"market.vault.network" = "Сеть";
+"market.vault.protocol" = "Протокол";
+"market.vault.underlying_token" = "Базовый токен";
+"market.vault.hoders" = "Держатели";
+"market.vault.open_dapp" = "Открыть DApp";
+
+// Coin Page
+
+"coin_page.overview" = "Цена";
+"coin_page.analytics" = "Аналитика";
+"coin_page.markets" = "Рынки";
+"coin_page.buy" = "Купить";
+"coin_page.sell" = "Продать";
+"coin_page.tweets" = "Твиты";
+
+// Coin Page -> Overview
+
+"coin_overview.indicators" = "Индикаторы";
+"coin_overview.indicators.show" = "Показать";
+"coin_overview.indicators.hide" = "Скрыть";
+"coin_overview.market_cap" = "Рын. капитализация";
+"coin_overview.circulating_supply" = "В обороте";
+"coin_overview.total_supply" = "Макс.выпуск";
+"coin_overview.diluted_market_cap" = "Разводненная капитализация";
+"coin_overview.genesis_date" = "Дата старта";
+"coin_overview.trading_volume" = "Объем торговли";
+
+"coin.overview.roi.header" = "Относительное изменение по сравнению с %@";
+"coin_overview.roi.hour24" = "24 Часа";
+"coin_overview.roi.day1" = "1 День";
+"coin_overview.roi.day7" = "1 Неделя";
+"coin_overview.roi.day14" = "2 Недели";
+"coin_overview.roi.day30" = "1 Месяц";
+"coin_overview.roi.day200" = "6 месяцев";
+"coin_overview.roi.year1" = "1 Год";
+
+"coin_overview.overview" = "Обзор";
+"coin_overview.description_warning" = "Это описание, сгенерированное искусственным интеллектом на основе предоставленного справочного материала для данной криптовалюты. Оно может содержать ошибки.";
+"coin_overview.blockchains" = "Блокчейны";
+"coin_overview.bips" = "BIPы";
+"coin_overview.coin_types" = "Типы токенов";
+"coin_overview.show_more" = "Показать больше";
+"coin_overview.show_less" = "Показать меньше";
+"coin_overview.links" = "Ссылки";
+
+"coin_overview.guide" = "Руководство";
+"coin_overview.website" = "Веб-сайт";
+"coin_overview.whitepaper" = "Тех. описание (whitepaper)";
+
+// Coin Page -> Analytics -> Select Performance
+
+"coin_overview.performance.select_coins.title" = "Выберите монеты";
+"coin_overview.performance.period" = "Период %d";
+"coin_overview.performance.assets" = "Выбранные активы";
+"coin_overview.performance.only_3" = "Выберите не более 3 активов";
+
+// Coin Page -> Analytics
+"technical_advice.over.bought" = "перекупленный";
+"technical_advice.over.sold" = "перепроданный";
+"technical_advice.down" = "вниз";
+"technical_advice.up" = "вверх";
+
+"technical_advice.over.main" = "Действия с активом опасны.";
+"technical_advice.over.indicators.signal_date" = "C %@";
+"technical_advice.over.indicators" = "Актив находится за границей канала Bollinger Band и %@.";
+"technical_advice.over.rsi" = " RSI = %@, что также говорит о том, что актив %@.";
+"technical_advice.over.advice" = " Возможно сильное движение %@, поэтому лучше дождаться возвращения цены актива в канал.";
+
+"technical_advice.strong.indicators" = "Актив был %@, но сейчас вернулся в канал Bollinger Band. Это говорит о возможной смене треда.";
+"technical_advice.strong.rsi" = " При этом RSI = %@, что все еще говорит о том, что он %@.";
+"technical_advice.strong.advice" = " Это может являться очень сильным сигналом для входа в рынок. Учитывайте, что возможны несколько попыток движения %@ после возвращения в канал, поэтому не забывайте о риск менеджменте.";
+
+"technical_advice.stable.rsi" = " При этом RSI = %@, что тоже говорит об развороте тренда (RSI пересек границу в 70%)";
+"technical_advice.stable.advice" = "Цена возвращается к нейтральным показателям, однако есть еще потенциал движения вверх. Учитывайте, что RSI = 50 и середина Bollinger Bands являются довольно сильными сопротивлениями и возможными точками разворота тренда. Не забывайте про риск менеджмент.";
+
+"technical_advice.neutral.rsi" = "RSI = %@ также подтверждает отсутствие сильного тренда.";
+"technical_advice.neutral.indicators" = "Актив находился в зоне перекупленности/перепроданности, однако в текущий момент цена вернулась в канал Bollinger Band в нейтральную зону. RSI = %@ также подтверждает отсутствие сильного тренда, поэтому в целом цена актива стремится к усреднению и дальнейшее движение возможно в любую сторону.";
+"technical_advice.neutral.advice" = " В целом цена актива стремится к усреднению и дальнейшее движение возможно в любую сторону.";
+
+"technical_advice.other.title" = "Пожалуйста, обратите внимание:";
+
+"technical_advice.ema.above" = "выше";
+"technical_advice.ema.below" = "ниже";
+"technical_advice.ema.growth" = "рост";
+"technical_advice.ema.decrease" = "уменьшение";
+"technical_advice.ema.advice" = "EMA 200. Определяет общий настрой и тренд. Суточная цена актива находится %@ от EMA (%@). Это означает, что глобально актив настроен на %@.";
+
+"technical_advice.macd.positive" = "выше";
+"technical_advice.macd.negative" = "ниже";
+"technical_advice.macd.advice" = "MACD. Оценивает силу тренда, учитывая среднее изменение цены. Ежедневное значение гистограммы составляет %@ (%@). Цена актива в глобальном масштабе может измениться на %@.";
+
+"coin_analytics.indicators.title" = "Технические индикаторы";
+"coin_analytics.indicators.disclaimer" = "Всегда помните о применении управления рисками, и обратите внимание, что это не финансовый совет.";
+"coin_analytics.indicators.info.title" = "Технические индикаторы";
+"coin_analytics.indicators.info.description" = "Мы используем стратегию Bollinger Bands + RSI для определения сигналов торговли. Все расчеты основаны на ежедневных свечах и предоставляют рекомендации на среднесрочный период. Суть стратегии заключается в том, что цена актива должна достичь экстремума, выбиваясь из канала Bollinger Bands, а RSI должен находиться в зоне перекупленности/перепроданности. После того как цена возвращается в канал, существует высокая вероятность того, что цена вернется к средним значениям или попытается пробить канал с другой стороны. Обратите внимание, что стратегия может давать несколько ложных сигналов во время сильных рыночных движений, прежде чем появится правильный сигнал.\n\nПожалуйста, помните, что очень важно применять управление рисками при торговле и помнить о сокращении убытков, если ситуация на рынке изменится!";
+"coin_analytics.indicators.details" = "Подробности";
+"coin_analytics.indicators.hide_details" = "Скрыть детали";
+"coin_analytics.indicators.show_details" = "Показать детали";
+"coin_analytics.indicators.summary" = "Общая оценка";
+"coin_analytics.indicators.no_data" = "Нет данных";
+"coin_analytics.indicators.oversold" = "Рискованно";
+"coin_analytics.indicators.strong_buy" = "Активно покупать";
+"coin_analytics.indicators.buy" = "Покупать";
+"coin_analytics.indicators.neutral" = "Нейтрально";
+"coin_analytics.indicators.sell" = "Продавать";
+"coin_analytics.indicators.strong_sell" = "Активно продавать";
+"coin_analytics.indicators.overbought" = "Рискованно";
+"coin_analytics.period" = "Период";
+"coin_analytics.period.select_title" = "Выберите период";
+
+"coin_analytics.details" = "Подробности";
+
+"coin_analytics.not_available" = "В этом проекте нет аналитических данных";
+
+"coin_analytics.technical_indicators" = "Технические индикаторы";
+"coin_analytics.technical_indicators.info1" = "Сводка: Это общий обзор технических характеристик актива, учитывающий различные технические индикаторы и временные рамки. Она предоставляет консенсусное мнение (Покупать, Продавать или Нейтрально) на основе этих индикаторов.";
+"coin_analytics.technical_indicators.info2" = "Скользящие средние (MA): Это обычно используемые технические индикаторы, позволяющие сгладить данные о ценах для создания индикатора следующего тренда. Они показывают среднюю цену за определенный период времени. Существует несколько типов MAs:\n\nSimple Moving среднее значение (SMA): Это вычисляет среднее значение выбранного диапазона цен, обычно закрывают цены, по количеству периодов в этом диапазоне.\n\nЭкспоненциальное скользящее среднее (EMA): Это даёт больше веса для последних цен, тем самым реагируя быстрее на последние изменения цен.";
+"coin_analytics.technical_indicators.info3" = "Осцилляторы: Это технические индикаторы, которые колеблются со временем в диапазоне (выше и ниже центральной линии или между заданными уровнями). Они предназначены для идентификации перекупленных и перепродаваемых условий на рынке. Вот несколько распространенных осцилляторов:\n\nИндекс относительной силы (RSI): Это измеряет скорость и изменение движений цен. Обычно он используется для идентификации перекупленных или перепроданных условий.\n\nДвижение среднего сближения (MACD): Используется для выявления потенциальных сигналов на покупку и продажу. Она запускает технические сигналы, когда она пересекает линии сигнала выше (покупать) или ниже (продавать).";
+
+"coin_analytics.cex_volume" = "Объем CEX";
+"coin_analytics.cex_volume_rank" = "Рейтинг объема CEX";
+"coin_analytics.cex_volume_rank.description" = "Торговый объем токена на централизованных биржах.";
+"coin_analytics.cex_volume_rank.sorting_field" = "Объем";
+"coin_analytics.cex_volume.info1" = "Общий объем торгов по токену на ведущих централизованных биржах за 30-дневный период.";
+"coin_analytics.cex_volume.info2" = "График, показывающий колебания дневного объема торговли токеном на ведущих централизованных биржах за 1 год.";
+"coin_analytics.cex_volume.info3" = "Рейтинг токена основан на объеме торговли на ведущих централизованных биржах за 30-дневный период.";
+"coin_analytics.cex_volume.info4" = "Список всех токенов, ранжированных по объему торговли на централизованных биржах за последние 24ч/7Д / 1М.";
+
+"coin_analytics.dex_volume" = "Объем DEX";
+"coin_analytics.dex_volume_rank" = "Рейтинг объема DEX";
+"coin_analytics.dex_volume_rank.description" = "Торговый объем токена на децентрализованных биржах.";
+"coin_analytics.dex_volume_rank.sorting_field" = "Объем";
+"coin_analytics.dex_volume.info1" = "Общий объем торгов по токену на ведущих децентрализованных биржах за 30-дневный период.";
+"coin_analytics.dex_volume.info2" = "График, показывающий колебания дневного объема торговли токеном на ведущих децентрализованных биржах за 1 год.";
+"coin_analytics.dex_volume.info3" = "Рейтинг токена основан на объеме торговли на ведущих децентрализованных биржах за 30-дневный период.";
+"coin_analytics.dex_volume.info4" = "Список всех токенов, ранжированных по объему торговли на децентрализованных биржах за 24ч/7дн/1мес.";
+"coin_analytics.dex_volume.tracked_dexes" = "Отслеживаемые DEX биржи:";
+"coin_analytics.dex_volume.tracked_dexes.info1" = "Ethereum : Uniswap V2/3, Sushiswap";
+"coin_analytics.dex_volume.tracked_dexes.info2" = "Binance-Smart-Chain : PancakeSwap";
+
+"coin_analytics.dex_liquidity" = "Ликвидность DEX";
+"coin_analytics.dex_liquidity_rank" = "Рейтинг ликвидности DEX";
+"coin_analytics.dex_liquidity_rank.description" = "Рейтинг токенов основан по доступной ликвидности на децентрализованных биржах.";
+"coin_analytics.dex_liquidity_rank.sorting_field" = "Ликвидность";
+"coin_analytics.dex_liquidity.info1" = "Общая ликвидность, доступная в настоящий момент для токена на ведущих децентрализованных биржах.";
+"coin_analytics.dex_liquidity.info2" = "График, отражающий колебания доступной ликвидности для токена на ведущих децентрализованных биржах за 1 год.";
+"coin_analytics.dex_liquidity.info3" = "Список всех токенов, ранжированных по доступной ликвидности на ведущих децентрализованных биржах.";
+"coin_analytics.dex_liquidity.tracked_dexes" = "Отслеживаемые DEX биржи:";
+"coin_analytics.dex_liquidity.tracked_dexes.info1" = "Ethereum : Uniswap V2/3, Balancer V1/2, Bancor V2, Curve, Sushiswap";
+"coin_analytics.dex_liquidity.tracked_dexes.info2" = "Binance-Smart-Chain : PancakeSwap, DODO V1/2";
+
+"coin_analytics.active_addresses" = "Ежедневные активные адреса";
+"coin_analytics.active_addresses.30_day_unique_addresses" = "Уникальные адреса за 30 дней";
+"coin_analytics.active_addresses_rank" = "Рейтинг активных адресов";
+"coin_analytics.active_addresses_rank.description" = "Список токенов, ранжированных по количеству уникальных адресов транзакций с токеном.";
+"coin_analytics.active_addresses_rank.sorting_field" = "Активно";
+"coin_analytics.active_addresses.info1" = "Общее количество уникальных ежедневных активных адресов за 24 часа.";
+"coin_analytics.active_addresses.info2" = "График, показывающий вариацию количества ежедневных активных адресов в течение 1 года.";
+"coin_analytics.active_addresses.info3" = "Общее количество уникальных адресов блокчейна, с которых проводились транзакции с токеном за 30 дней.";
+"coin_analytics.active_addresses.info4" = "Рейтинг токена основан на количестве активных кошельков, используемых для транзакций с токеном за 30-дневный период.";
+"coin_analytics.active_addresses.info5" = "Список всех токенов, ранжированных по ежедневному количеству активных адресов транзакций с токеном с интервалом 24ч. / 7 дн. / 1 мес.";
+
+"coin_analytics.transaction_count" = "Количество транзакций";
+"coin_analytics.transaction_count_rank" = "Рейтинг кол-ва транзакций";
+"coin_analytics.transaction_count_rank.description" = "Токены ранжируются по количеству транзакций в блокчейне.";
+"coin_analytics.transaction_count_rank.sorting_field" = "Кол-во";
+"coin_analytics.transaction_count.info1" = "Общее количество уникальных транзакций блокчейна с токеном более 30 дней.";
+"coin_analytics.transaction_count.info2" = "График, отражающий колебания количества транзакций за 1 год.";
+"coin_analytics.transaction_count.info3" = "Рейтинг токена основан на количестве транзакций с токеном за 30-дневный период.";
+"coin_analytics.transaction_count.info4" = "Список всех токенов, ранжированных на основе количества транзакций с интервалом 24ч / 7Д / 1М.";
+"coin_analytics.transaction_count.info5" = "Общее количество токенов, отправленных через блокчейн за 30-дневный период.";
+
+"coin_analytics.holders" = "Держатели";
+"coin_analytics.holders_rank" = "Рейтинг держателей";
+"coin_analytics.holders_rank.description" = "Рейтинг токенов по уникальным адресам, содержащим их в нескольких блокчейнах.";
+"coin_analytics.holders_rank.sorting_field" = "Держатели";
+"coin_analytics.holders.info1" = "Общее количество уникальных адресов с токенами в различных блокчейнах.";
+"coin_analytics.holders.info2" = "Топ-10 кошельков с токенами в каждом блокчейне.";
+"coin_analytics.holders.tracked_blockchains" = "Отслеживаемые блокчейны: Ethereum, Binance Smart Chain, Optimism, Arbitrum, Celo, Cronos, Avalanche, Fantom, Polygon";
+"coin_analytics.holders.in_top_10_addresses" = "в топ-10 держателей";
+"coin_analytics.holders.count" = "Всего держателей: %@";
+"coin_analytics.holders.see_all" = "Посмотреть всё";
+
+"coin_analytics.project_tvl" = "Проект TVL";
+"coin_analytics.tvl_ratio" = "Рын.кап / Соотношение TVL ";
+"coin_analytics.project_tvl.info_title" = "Проект TVL (совокупная сумма средств заблокирована)";
+"coin_analytics.project_tvl.info1" = "TVL (или активы под управлением) в проектных смарт-контрактах.";
+"coin_analytics.project_tvl.info2" = "График, отражающий колебания TVL в проектных смарт-контрактах за период, превышающий 1 год.";
+"coin_analytics.project_tvl.info3" = "Рейтинг токена по текущему TVL.";
+"coin_analytics.project_tvl.info4" = "Список всех токенов, ранжированных по текущему TVL.";
+"coin_analytics.project_tvl.info5" = "Соотношение рыночной капитализации/TVL в рамках проекта.";
+
+"coin_analytics.project_fee" = "Комиссия проекта";
+"coin_analytics.project_fee_rank" = "Рейтинг оплаты за проект";
+"coin_analytics.project_fee_rank.description" = "Токены ранжируются в соответствии с платами, полученными в рамках соответствующих проектов.";
+"coin_analytics.project_fee_rank.sorting_field" = "Объем";
+
+"coin_analytics.project_revenue" = "Доход от проекта";
+"coin_analytics.project_revenue_rank" = "Рейтинг доходов";
+"coin_analytics.project_revenue_rank.description" = "Токены ранжируются по пассивному доходу владельцев, получаемому через стекинг или сжигание токенов.";
+"coin_analytics.project_revenue_rank.sorting_field" = "Доход";
+
+"coin_analytics.other_data" = "Другие данные";
+
+"coin_analytics.reports" = "Отчёты";
+
+"coin_analytics.funding" = "Финансирование";
+"coin_analytics.funding.lead" = "Лид";
+
+"coin_analytics.treasuries" = "Treasuries";
+"coin_analytics.treasuries.filters" = "Фильтры";
+"coin_analytics.treasuries.filter.all" = "Все";
+"coin_analytics.treasuries.filter.public" = "Публичный";
+"coin_analytics.treasuries.filter.private" = "Приватный";
+"coin_analytics.treasuries.filter.etf" = "ETF";
+
+"coin_analytics.audits" = "Аудиты";
+"coin_analytics.audits.issues" = "Запросы";
+"coin_analytics.audits.no_reports" = "Нет аудиторских отчетов";
+
+"coin_analytics.last_30d" = "Последние 30 дн.";
+"coin_analytics.current" = "текущий";
+
+"coin_analytics.overall_score" = "Общий балл";
+"coin_analytics.overall_score.excellent" = "Отлично";
+"coin_analytics.overall_score.good" = "Хорошо";
+"coin_analytics.overall_score.fair" = "Приемлемо";
+"coin_analytics.overall_score.poor" = "Плохо";
+"coin_analytics.overall_score.cex_volume" = "Общий балл основан на средневзвешенном объеме торговли за последние 7 дней на централизованных биржах.";
+"coin_analytics.overall_score.dex_volume" = "Общий балл основан на среднем ежедневном объеме торговли на децентрализованных биржах за последние 7 дней.";
+"coin_analytics.overall_score.dex_liquidity" = "Общий балл основан на общей доступной ликвидности на децентрализованных биржах.";
+"coin_analytics.overall_score.active_addresses" = "Общий балл основан на среднедневных активных адресах за последние 7 дней.";
+"coin_analytics.overall_score.project_tvl" = "Общая балл основан на общей закрытой стоимости (активы, находящиеся в ведении управления) на проекте, представленном данным токеном.";
+"coin_analytics.overall_score.transaction_count" = "Общий счет основан на среднем подсчете ежедневных транзакций за последние 7 дней.";
+"coin_analytics.overall_score.holders" = "Общий балл основан на общем количестве адресов, содержащих соответствующий токен.";
+
+"coin_analytics.rank" = "Рейтинг";
+"coin_analytics.30_day_rank" = "Рейтинг на 30д";
+"coin_analytics.30_day_volume" = "Объем за 30д";
+
+"coin_analytics.analysis.title" = "Анализ смарт-контрактов";
+"coin_analytics.analysis.high_risk_items" = "Элементы высокого риска";
+"coin_analytics.analysis.medium_risk_items" = "Элементы среднего риска";
+"coin_analytics.analysis.attention_required" = "Требуется внимание";
+"coin_analytics.analysis.token_detectors" = "Детекторы токенов";
+"coin_analytics.analysis.general_detectors" = "Общие детекторы";
+"coin_analytics.analysis.issues" = "Запросы: %@";
+
+// Coin Page -> Markets
+
+"coin_markets.empty" = "Нет доступных данных";
+"coin_markets.filter.all" = "Все";
+"coin_markets.filter.verified" = "Подтверждено";
+"coin_markets.filter.cex" = "CEX";
+"coin_markets.filter.dex" = "DEX";
+"coin_markets.verified" = "Подтверждено";
+
+// Coin Page -> Tweets
+
+"coin_tweets.reference_type.retweeted" = "Ретвитнуто @%@";
+"coin_tweets.reference_type.quoted" = "Цитировано @%@";
+"coin_tweets.reference_type.replied" = "Ответил @%@";
+"coin_tweets.no_tweets_yet" = "Пока нет твитов";
+"coin_tweets.not_available" = "Twitter не доступен";
+"coin_tweets.see_on_twitter" = "Посмотреть в Twitter";
+
+// Coin Page -> Indicators
+
+"chart_indicators.title" = "Индикаторы";
+"chart_indicators.moving_averages" = "Скользящие средние";
+"chart_indicators.oscillators" = "Осцилляторы";
+
+"chart_indicators.settings.period.error" = "Период не может быть больше чем %d";
+
+"chart_indicators.settings.ma.description" = "В EMA, SMA и WMA используются средние значения для технического анализа:\n\nEMA подчеркивает последние цены для более быстрых реакций.\nСредние цены SMA для общего представления тренда.\nЧувствительность и шумовое снижение ВМА путем линейного взвешивания последних данных";
+"chart_indicators.settings.ma.type_title" = "Тип";
+"chart_indicators.settings.ma.period_title" = "Период";
+
+"chart_indicators.settings.rsi.title" = "RSI";
+"chart_indicators.settings.rsi.description" = "Индекс относительной силы (RSI) - это колебатель импульса, который измеряет скорость и изменения цен, определяющий перекупленные (более 70) или перепродаваемые (менее 30) рыночные условия. Она также может обнаружить изменения цен через расхождения.";
+"chart_indicators.settings.rsi.period_title" = "Длина RSI";
+
+"chart_indicators.settings.macd.title" = "MACD";
+"chart_indicators.settings.macd.description" = "Дивергенция Moving Average Convergence (MACD) — индикатор динамики, который отслеживает отношения между двумя ЭРА ценой безопасности. Это сигнализирует о возможности покупки или продажи, когда линия MACD (12-ти периодная EMA минус 26-ти периодов EMA) пересекает девять периодов EMA, известную как сигнальная линия.";
+"chart_indicators.settings.macd.fast_period_title" = "Fast Length";
+"chart_indicators.settings.macd.slow_period_title" = "Slow Length";
+"chart_indicators.settings.macd.signal_period_title" = "Сглаживание сигнала";
+
+"chart_indicators.settings.macd.slow_fast.error" = "Fast Length должна быть меньше Slow Length";
+
+// Transactions
+
+"transactions.title" = "Транзакции";
+"transactions.tab_bar_item" = "Транзакции";
+"transactions.filter_all" = "Все";
+"transactions.syncing_placeholder" = "Пожалуйста, дождитесь завершение синхронизации.";
+"transactions.empty_text" = "У вас ещё нет незавершенных или прошлых транзакций";
+"transactions.pending" = "В обработке";
+"transactions.processing" = "В процессе";
+"transactions.completed" = "Завершено";
+"transactions.failed" = "Не удалось";
+"transactions.not_processed" = "Не обработано";
+
+"transactions.receive" = "Получено";
+"transactions.send" = "Отправлено";
+"transactions.burn" = "Сжечь";
+"transactions.mint" = "Минт";
+"transactions.approve" = "Разрешено";
+"transactions.swap" = "Обмен выполнен";
+"transactions.shield" = "Shield";
+"transactions.unshield" = "Unshield";
+"transactions.transfer" = "Перевод";
+"transactions.contract_call" = "Вызов контракта";
+"transactions.contract_creation" = "Создание контракта";
+"transactions.external_call" = "Внешний вызов";
+"transactions.contract_deploy" = "Развертывание контракта";
+"transactions.account_created" = "Аккаунт создан";
+
+"transactions.to" = "Кому %@";
+"transactions.from" = "От %@";
+"transactions.funder" = "Источник средств: %@";
+"transactions.account" = "Аккаунт: %@";
+
+"transactions.multiple" = "Множество";
+
+"transactions.value.unlimited" = "безлимитный";
+
+"transactions.today" = "Сегодня";
+"transactions.yesterday" = "Вчера";
+
+"transactions.types.all" = "Все";
+"transactions.types.incoming" = "Получено";
+"transactions.types.outgoing" = "Отправлено";
+"transactions.types.swap" = "Обмены";
+"transactions.types.approve" = "Разрешения";
+
+"transactions.unknown_transaction.title" = "Неизвестная транзакция";
+"transactions.unknown_transaction.description" = "Транзакция не может быть обработана";
+
+"transactions.ton_transaction.title" = "Ton транзакция";
+"transactions.stellar_transaction.title" = "Транзакция Stellar";
+"transactions.xrp_transaction.title" = "Транзакция XRP Ledger";
+"transactions.trust_set" = "Доверительная линия";
+"tx_info.operation_type" = "Тип операции";
+"transactions.contract" = "Контракт";
+
+// Transaction Info
+
+"tx_info.title" = "Детали транзакции";
+"tx_info.date" = "Дата";
+"tx_info.from_hash" = "От";
+"tx_info.transaction_id" = "ID";
+"tx_info.to_hash" = "Кому";
+"tx_info.spender" = "Покупатель";
+"tx_info.contact_name" = "Имя контакта";
+"tx_info.rate" = "Исторический курс";
+"tx_info.options.speed_up" = "Ускорить";
+"tx_info.options.cancel" = "Отменить транзакцию";
+"tx_info.transaction.already_in_block" = "Транзакция уже в блоке";
+"tx_info.fee" = "Комиссия";
+"tx_info.fee.estimated" = "Комиссия (прим.)";
+"tx_info.to_self_note" = "Данная транзакция отправлена на собственный адрес";
+"tx_info.double_spent_note" = "Риск двойной траты!";
+"tx_info.locked_until" = "Заблокировано до %@";
+"tx_info.unlocked_at" = "Разблокировано %@";
+"tx_info.recipient_hash" = "Получатель";
+"tx_info.raw_transaction" = "Неподтвержденная транзакция";
+"tx_info.memo" = "Мемо";
+"tx_info.tx_secret_key" = "Секретный ключ транзакции";
+"tx_info.service" = "Сервис";
+"tx_info.view_on" = "Просмотреть на %@";
+"tx_info.you_pay" = "Вы платите";
+"tx_info.you_get" = "Вы получите";
+"tx_info.you_paid" = "Вы заплатили";
+"tx_info.you_got" = "Вы получили";
+"tx_info.price" = "Цена";
+"tx_info.scam_warning" = "Эта транзакция подозрительна и может быть мошенничеством. Пожалуйста, не копируйте никакие адреса из этой транзакции.";
+"tx_info.resend_description" = "Это действие попытается аннулировать предыдущую транзакцию, переотправив ее с более высокой комиссией.";
+
+// Settings
+
+"settings.title" = "Настройки";
+"settings.manage_accounts" = "Кошельки";
+"settings.blockchain_settings" = "Настройки блокчейна";
+"settings.backup_manager" = "Резерв.копирование";
+"settings.security" = "Безопасность";
+"settings.base_currency" = "Базовая валюта";
+"settings.language" = "Язык";
+"settings.faq" = "FAQ";
+"settings.info_subtitle" = "децентрализованное приложение";
+"settings.donate.title" = "Поддержи нас";
+"settings.rate_us" = "Оцените нас";
+"settings.tell_friends" = "Расскажите друзьям";
+"settings.social_networks.label" = "Be Unstoppable";
+"settings.dapp_connection" = "Подключение к DApp";
+"settings.appearance" = "Настройки интерфейса";
+
+// Settings -> Base Currency
+
+"settings.base_currency.title" = "Базовая валюта";
+"settings.base_currency.other" = "Другое";
+"settings.base_currency.disclaimer" = "Отказ от ответственности";
+"settings.base_currency.disclaimer.description" = "Данные об обменных курсах предоставляются сторонним сервисом - Coingecko.com.\n\nПриложение кошелька %@ не гарантирует, что эти значения всегда верны и соответствуют рыночным данным. Вероятность несоответствия выше, если вы выбираете базовую валюту отличную от %@.";
+"settings.base_currency.disclaimer.set" = "Установить";
+
+// Settings -> Manage Wallet
+
+"manage_wallets.title" = "Токены";
+"manage_wallets.not_found" = "Ничего не найдено. Попробуйте добавить токен вручную.";
+"manage_wallets.empty" = "Нет активных кошельков";
+"manage_accounts.not_found" = "Результаты не найдены.";
+"manage_wallets.search_placeholder" = "Имя, код или адрес контракта";
+"manage_wallets.contract_address" = "Адрес контракта";
+"manage_wallets.derivation_description" = "Существует 4 распространенных формата адресов %@ кошельков для получения входящих платежей:\n\n- BIP44 (более старый)\n- BIP49\n- BIP84 (рекомендованный)\n- BIP86 (самый новый)\n\nХотя кошелек %@ поддерживает все четыре формата, рекомендуется использовать %@ кошелек, работающий в формате BIP84.";
+"manage_wallets.bitcoin_cash_coin_type_description" = "Существует 2 формата адресов, которые кошельки Bitcoin Cash могут использовать для приема входящих платежей:\n\n- TYPE 0 (более старый)\n- TYPE 145 (более новый)\n\nХотя кошелек %@ поддерживает оба формата, рекомендуется использовать кошелек Bitcoin Cash, работающий в формате TYPE 145.";
+
+
+// Settings -> Terms
+
+"terms.title" = "Условия использования";
+"terms.i_agree" = "Я принимаю";
+
+"terms.item.backup_recovery" = "Надёжно сохраните фразу восстановления для каждого кошелька. Это единственный способ восстановить доступ к средствам, если приложение будет удалено или перестанет работать. Никто не сможет восстановить её за вас.";
+"terms.item.device_pin" = "Отключение PIN-кода (или пароля) разблокировки телефона полностью удалит все кошельки из приложения. Вам потребуется фраза восстановления, чтобы вернуть доступ.";
+"terms.item.privacy_notice" = "Приложение не отслеживает и не собирает данные о ваших балансах и транзакциях - мы даже не знаем, сколько людей им пользуется. Оно фиксирует только анонимную статистику использования (открытые страницы, нажатия кнопок), чтобы улучшать интерфейс. Это можно отключить в Настройки → Конфиденциальность";
+"terms.item.decentralized" = "Мы не храним ваши активы, не имеем доступа к вашим приватным ключам и не выполняем транзакции от вашего имени. Приложение не предоставляет брокерские, обменные, кастодиальные, эскроу-сервис или услуги по переводу денежных средств. Все транзакции инициируются, подписываются и отправляются вами напрямую в публичные блокчейн-сети.";
+"terms.item.commission" = "В рамках модели монетизации приложение получает небольшие комиссии с DEX-обменов, выполняемых внутри кошелька. Это помогает нам оставаться независимыми, с открытым исходным кодом и не привлекать венчурный капитал.";
+"terms.item.irreversibility" = "Транзакции в блокчейн являются необратимыми. Перед подтверждением всегда внимательно проверяйте детали транзакции.";
+"terms.item.software" = "Приложение имеет открытый исходный код, и всё, что указано выше, может быть публично проверено любым пользователем.";
+"terms.item.compliance" = "Вы несёте полную ответственность за безопасность своих средств, свои действия и соблюдение применимого законодательства как в вашей юрисдикции, так и на международном уровне.";
+"terms.item.user_responsibility" = "Продолжая, вы подтверждаете, что безопасность ваших средств и соблюдение законодательства являются вашей личной ответственностью.";
+
+// Settings -> Tell Friends
+
+"settings_tell_friends.text" = "Be Unstoppable";
+
+// Settings -> Blockchain Settings
+
+"blockchain_settings.title" = "Настройки блокчейна";
+
+// Settings -> Backup Manager
+
+"backup_app.backup_manager.title" = "Резерв.копирование";
+"backup_app.backup_manager.restore" = "Восстановить резервную копию";
+"backup_app.backup_manager.restore.description" = "Восстановите кошелёк и данные приложения из файла резервной копии.";
+"backup_app.backup_manager.create" = "Создать новую резерв. копию";
+"backup_app.backup_manager.create.description" = "Создайте файл резервной копии ваших кошельков и данных приложения.";
+
+"backup_app.backup_type.title" = "Сохранить резервную копию";
+"backup_app.backup_type.cloud" = "в iCloud";
+"backup_app.backup_type.cloud.description" = "Сохраните файл резервной копии в хранилище iCloud.";
+"backup_app.backup_type.file" = "в файлы";
+"backup_app.backup_type.file.description" = "Сохранение файла резервной копии в локальную папку.";
+
+// Backup Content Selection
+
+"backup_content.title.create" = "Создать резервную копию";
+"backup_content.description.backup" = "Выберите, что включить в резервную копию. Вы можете сохранить все или только выбранные элементы.";
+"backup_content.description.restore" = "Выберите, что восстановить. Вы можете восстановить всё или только выбранные элементы.";
+
+"backup_content.header.wallets" = "Кошельки";
+"backup_content.header.data" = "Данные";
+
+"backup_content.data.contacts.title" = "Контакты";
+"backup_content.data.contacts.subtitle" = "%d сохранённых адресов";
+
+"backup_content.data.favorites.title" = "Избранное";
+"backup_content.data.favorites.subtitle" = "%d активов";
+
+"backup_content.data.custom_rpc.title" = "Пользовательский RPC";
+"backup_content.data.custom_rpc.subtitle" = "%d сетей";
+
+"backup_content.data.preferences.title" = "Настройки";
+"backup_content.data.preferences.subtitle" = "Язык, Валюта, Оформление...";
+
+"backup_app.backup.disclaimer.cloud.title" = "Резерв. копирование в iCloud";
+"backup_app.backup.disclaimer.cloud.description" = "iCloud - это облачный сервис для хранения данных, предоставляемый компанией Apple. Важно знать, что ваши данные резервной копии будут сохранены на серверах Apple.";
+"backup_app.backup.disclaimer.cloud.checkbox_label" = "Я понимаю, что закрытие доступа к моему iCloud, приведет к потере доступа к резервной копии соответствующего кошелька.";
+"backup_app.backup.disclaimer.file.title" = "Резерв. копирование в файл";
+"backup_app.backup.disclaimer.file.description" = "Устройства для хранения данных, такие как жесткие диски, USB-накопители, хранилище на смартфонах и др., все подвержены потере из-за физического повреждения, кражи или других непредвиденных обстоятельств.";
+"backup_app.backup.disclaimer.file.checkbox_label" = "Я понимаю, что кража или повреждение устройства резервного копирования может привести к потере резервной копии для соответствующего кошелька.";
+
+"backup.disclaimer.cloud.title" = "Резерв. копирование в iCloud";
+"backup.disclaimer.cloud.description" = "iCloud - это облачный сервис для хранения данных, предоставляемый компанией Apple. Важно знать, что ваши данные резервной копии будут сохранены на серверах Apple.";
+"backup.disclaimer.cloud.checkbox_label" = "Я понимаю, что закрытие доступа к моему iCloud, приведет к потере доступа к резервной копии соответствующего кошелька.";
+"backup.disclaimer.file.title" = "Резерв. копирование в файл";
+"backup.disclaimer.file.description" = "Устройства для хранения данных, такие как жесткие диски, USB-накопители, хранилище на смартфонах и др., все подвержены потере из-за физического повреждения, кражи или других непредвиденных обстоятельств.";
+"backup.disclaimer.file.checkbox_label" = "Я понимаю, что кража или повреждение устройства резервного копирования может привести к потере резервной копии для соответствующего кошелька.";
+"backup_app.backup.name.title" = "Имя резервной копии";
+"backup_app.backup.name.description" = "Введите имя файла резервной копии.";
+
+"backup_app.backup.form.title" = "Защита резервной копии";
+"backup_app.backup.form.description" = "Создайте пароль для защиты файла резервной копии.";
+"backup_app.backup.password.title" = "Пароль резервной копии";
+"backup_app.backup.password.description" = "Установите пароль разблокировки для вашей резервной копии. Пароль должен содержать как минимум 8 символов и включать хотя бы одну строчную букву, заглавную букву, цифру и специальный символ.";
+"backup_app.backup.password.highlighted_description" = "Этот пароль используется для шифрования файла резервной копии вашего кошелька. Его невозможно восстановить или сбросить в случае утери или забвения.";
+
+"backup_app.restore_type.title" = "Восстановить";
+
+"backup_app.restore.notice.description" = "Сохранённые контакты будут заменены данными из резервной копии.";
+
+"backup.password.title" = "Пароль резервной копии";
+"backup.password.description" = "Установите пароль разблокировки для вашей резервной копии. Пароль должен содержать как минимум 8 символов и включать хотя бы одну строчную букву, заглавную букву, цифру и специальный символ.";
+"backup.password.highlighted_description" = "Этот пароль используется для шифрования файла резервной копии вашего кошелька. Его невозможно восстановить или сбросить в случае утери или забвения.";
+
+"backup.password.generate.title.cloud" = "Использовать надёжный пароль?";
+"backup.password.generate.description.cloud" = "Защитите зашифрованную резервную копию уникальным паролем. Он будет сохранён в приложении «Пароли».";
+"backup.password.generate.action.cloud" = "Сохранить и заполнить";
+"backup.password.generator.error.invalid_length" = "Недопустимая длина пароля (должна быть >8)";
+"backup.password.generator.error.random_failed" = "Не удалось сгенерировать безопасный случайный пароль";
+"backup.password.keychain.error.encoding" = "Ошибка кодирования Связки ключей";
+"backup.password.keychain.error.save_failed" = "Ошибка Связки ключей! %@";
+
+// Settings -> Security
+
+"settings_security.title" = "Безопасность";
+"settings_security.enable_passcode" = "Включить код доступа";
+"settings_security.edit_passcode" = "Изменить код";
+"settings_security.disable_passcode" = "Отключить код доступа";
+"settings_security.auto_lock" = "Автоблокировка";
+"settings_security.auto_lock.description" = "Автоматически блокирует приложение по истечении выбранного времени.";
+"settings_security.balance_auto_hide" = "Автоскрытие баланса";
+"settings_security.balance_auto_hide.description" = "Автоматически скрывает баланс при открытии приложения, независимо от предыдущих настроек.";
+"settings_security.enable_duress_mode" = "Установить режим Duress";
+"settings_security.edit_duress_passcode" = "Изменить Duress код";
+"settings_security.disable_duress_mode" = "Отключить Duress код";
+"settings_security.duress_mode.description" = "Специализированный режим, разработанный для обеспечения безопасности выбранных кошельков в условиях принуждения.";
+
+"biometry.off" = "Выкл.";
+"biometry.manual" = "Вручную";
+"biometry.on" = "Вкл.";
+
+// Create Passcode
+
+"create_passcode.title" = "Создать код доступа";
+"create_passcode.description" = "Ваш пароль будет использоваться для разблокировки вашего кошелька";
+"create_passcode.description.biometry" = "Установите код доступа для включения %@";
+"create_passcode.description.duress_mode" = "Установите код для включения режима Duress";
+"create_passcode.confirm_passcode" = "Подтвердить";
+
+// Enable Duress Mode
+
+"enable_duress_mode.intro.title" = "Режим Duress";
+"enable_duress_mode.intro.description" = "Этот режим позволяет пользователю установить несколько паролей для разблокировки приложения, при этом заданный пароль отображает только определенные кошельки. Создан для обеспечения безопасности выбранных кошельков в случае принуждения или угроз.";
+"enable_duress_mode.intro.notes" = "Примечания";
+"enable_duress_mode.intro.biometrics.description" = "Функция %@ будет работать для разблокировки режима Duress. Вы можете отключить %@ для удобства.";
+"enable_duress_mode.intro.passcode_disabling" = "Отключение кода доступа";
+"enable_duress_mode.intro.passcode_disabling.description" = "Отключение пароля в основном режиме автоматически сбросит режим Duress.";
+"enable_duress_mode.intro.passcode_change" = "Изменить код доступа";
+"enable_duress_mode.intro.passcode_change.description" = "Изменение пароля в режиме Duress также изменит текущий пароль для этого режима.";
+
+"enable_duress_mode.select.title" = "Выберите кошельки";
+"enable_duress_mode.select.description" = "Выберите кошельки, которые будут отображаться в режиме Duress.";
+"enable_duress_mode.select.wallets" = "Кошельки";
+"enable_duress_mode.select.watch_wallets" = "Просмотр кошелька";
+
+"enable_duress_mode.passcode.title" = "Duress код";
+"enable_duress_mode.passcode.description" = "Установите код для режима Duress";
+"enable_duress_mode.passcode.confirm" = "Подтвердить";
+
+// Edit Passcode
+
+"edit_passcode.title" = "Изменить код";
+"edit_passcode.enter_new_passcode" = "Введите новый код";
+"edit_passcode.confirm_new_passcode" = "Подтвердить";
+
+// Edit Duress Passcode
+
+"edit_duress_passcode.title" = "Изменить Duress код";
+"edit_duress_passcode.enter_new_passcode" = "Введите новый код для режима Duress";
+"edit_duress_passcode.confirm_new_passcode" = "Подтвердить";
+
+// Set Passcode
+
+"set_passcode.invalid_confirmation" = "Недействительное подтверждение";
+"set_passcode.already_used" = "Этот пароль уже используется";
+
+// Unlock
+
+"unlock.title" = "Разблокировать";
+"unlock.passcode" = "Введите код доступа";
+"unlock.biometry_reason" = "Разблокировать кошелек";
+"unlock.attempts_left" = "Осталось попыток: %@";
+"unlock.disabled_until" = "Отключено до: %@";
+"unlock.random" = "Случайный";
+
+"security_settings.delete_alert_button" = "Удалить с телефона";
+
+"btc_blockchain_settings.restore_source" = "Источник восстановления";
+"btc_blockchain_settings.restore_source.description" = "Выберите источник данных для восстановления кошелька с транзакциями.";
+"btc_blockchain_settings.restore_source.alert" = "После изменения источника восстановления, кошелек должен будет повторно синхронизироваться с блокчейном %@.";
+
+"btc_restore_mode.blockchair" = "Быстро, не приватно";
+"btc_restore_mode.hybrid" = "Медленно, не приватно";
+"btc_restore_mode.blockchain" = "Медленно, приватно";
+
+"btc_transaction_sort_mode.shuffle" = "Перемешать";
+"btc_transaction_sort_mode.shuffle.description" = "Случайное индексирование";
+"btc_transaction_sort_mode.bip69" = "Детерминированный";
+"btc_transaction_sort_mode.bip69.description" = "Лексикографическая индексация";
+
+"blockchain_settings.info.restore_source" = "Источник восстановления";
+"blockchain_settings.info.restore_source.content" = "Этот параметр актуален только при восстановлении существующего кошелька. Это процесс получения истории транзакций для данной монеты, чтобы приложение кошелька могло отображать предыдущие транзакции и определять последний баланс. Это должно произойти только один раз при восстановлении пользователем ранее созданного кошелька. \n\nНа данный момент у такого мобильного кошелька, как %@, есть два возможных способа для реализации этого вопроса: \n\n1. С сервера API: существует предопределенный сторонний сервер, на котором размещается вся цепочка блоков, происходит обработка всех данных и их подготовка к быстрому предоставлению. Это быстрый метод, однако он предполагает потенциальное отслеживание IP-адресов и запрашиваемых данных. Этот вариант рекомендуется использовать из-за скорости получения данных (5-10 минут). Он сопряжен с минимальными рисками. Если пользователь восстанавливает данные со своего собственного сервера, то нет никакой угрозы конфиденциальности.\n\n2. Из блокчейна: в этом случае приложение пытается восстановить данные напрямую из p2p-сети узлов блокчейна. Приложение пингует многие из этих узлов и запрашивает у них данные. Потенциально эти узлы могут отслеживать IP-адрес пользователя и сделанные запросы, однако во время восстановления данных приложение может переключаться между узлами. В любое время в сети находится около 10 000 биткойн-узлов. Это медленный вариант обработки данных, она может занять 2-3 часа и приложение должно быть открыто во время их восстановления.";
+"blockchain_settings.info.rpc_source" = "Источник RPC";
+"blockchain_settings.info.rpc_source.content" = "Этот параметр определяет способ взаимодействия приложения с блокчейнами при отправке или получении транзакций.\n\nКогда речь идет о Bitcoin, Bitcoin Cash, Litecoin, и Dash, связь с сетевыми узлами блокчейна полностью равноправна. %@ пингует многие узлы и связывается с одним из них. Каждый раз приложение подключается к другому узлу.\n\nЧто касается Ethereum и Binance Smart Chain, то пока нет подходящих альтернативных вариантов мобильных кошельков для взаимодействия с соответствующими блокчейнами кроме сторонних поставщиков услуг RPC (т.е. Infura.io) или личными узлами Ethereum. Это значит, что ваше взаимодействие с блокчейном не децентрализовано. \n\nЭто влияет не на ваши средства, а на возможность подключения к сети блокчейн.";
+
+// Manage Accounts
+
+"manage_accounts.migration_required" = "Требуется миграция";
+"manage_accounts.migration_recommended" = "Рекомендуется миграция";
+"manage_accounts.backup_required" = "Необходима резерв. копия";
+
+// Manage Keys
+
+"settings_manage_keys.title" = "Кошельки";
+"settings_manage_keys.delete" = "Удалить";
+"settings_manage_keys.backup" = "Резервная копия";
+"settings_manage_keys.delete.title" = "Удалить кошелек";
+"settings_manage_keys.delete.confirmation_remove" = "Действие удалит этот кошелек с устройства.";
+"settings_manage_keys.delete.confirmation_loose" = "Если вы не сделали резервную копию приватного ключа для этого кошелька, вы потеряете доступ к вашим средствам.";
+"settings_manage_keys.delete.confirmation_watch" = "Вы хотите приостановить просмотр этого адреса кошелька?";
+"settings_manage_keys.delete.confirmation_watch.button" = "Остановить просмотр";
+
+// Settings -> About App
+
+"settings.about_app.title" = "О приложении";
+"settings.about_app.app_version" = "Версия приложения";
+"settings.about_app.website" = "Веб-сайт";
+
+// Settings -> About App -> Contact
+
+"settings.contact.title" = "Свяжитесь с нами";
+"settings.contact.via_email" = "по электронной почте";
+"settings.contact.via_telegram" = "через Telegram";
+
+// Settings -> Privacy
+
+"settings.privacy" = "Конфиденциальность";
+"settings.privacy.description" = "%@ не собирает персональные данные, которые могут раскрывать вашу частную информацию, такую как балансы монет или адреса. Мы собираем некоторую статистику использования интерфейса исключительно для понимания нашей пользовательской базы и тенденций использования приложения. Эта функция может быть отключена по вашему желанию.";
+"settings.privacy.allow" = "Поделиться данными UI";
+"settings.privacy.allow.description" = "Эта настройка позволяет отключить аналитику UI/UX и обеспечить полную конфиденциальность.";
+"settings.privacy.nym" = "Скачать Nym VPN";
+"settings.privacy.nym.description" = "Получите лучшие условия на Nym VPN с Unstoppable - больше конфиденциальности по выгодной цене.";
+
+// Settings -> Appearance
+
+"appearance.title" = "Настройки приложения";
+
+"appearance.theme" = "Тема";
+"appearance.theme.system" = "Системная";
+"appearance.theme.dark" = "Тёмная";
+"appearance.theme.light" = "Светлая";
+
+"appearance.markets_tab" = "Вкладка рынки";
+"appearance.hide_markets" = "Скрыть рынки";
+"appearance.hide_markets.description" = "Полностью скрыть вкладку «Рынки».";
+"appearance.price_change" = "Изменение цены (%)";
+"appearance.price_change.description" = "Выберите период времени для отображения изменения цены токена.";
+"appearance.price_change.24h" = "24ч";
+"appearance.price_change.1d" = "Полночь по UTC";
+
+"appearance.launch_screen" = "Запуск экрана";
+"appearance.launch_screen.description" = "Выберите, какой экран будет открываться в приложении по умолчанию.";
+"appearance.launch_screen.auto" = "По умолчанию";
+"appearance.launch_screen.balance" = "Баланс";
+"appearance.launch_screen.watchlist" = "Избранное";
+
+"appearance.balance_tab" = "Вкладка баланс";
+"appearance.amount_rounding" = "Округление суммы";
+"appearance.amount_rounding.description" = "Отображать округлённые балансы и суммы транзакций.";
+"appearance.send_screen" = "Экран отправки";
+"appearance.recently_sent" = "Недавно отправленные";
+"appearance.recently_sent.description" = "Показывать недавно отправленный адрес для токена.";
+"appearance.hide_buttons" = "Скрыть кнопки";
+"appearance.hide_buttons.description" = "Скрыть кнопки Отправить, Получить и Обмен на вкладке Баланс.";
+"appearance.balance_value" = "Балансы токенов";
+"appearance.balance_value.description" = "Отображать балансы с выделением в криптовалюте или фиате.";
+"appearance.balance_value.coin_fiat" = "Монета / Фиат";
+"appearance.balance_value.fiat_coin" = "Фиат / Монета";
+
+"appearance.app_icon" = "Иконка приложения";
+
+// Settings -> Subsription
+
+"subscription.premium.label" = "Премиум";
+"subscription.title" = "Подписка";
+"subscription.get" = "Получить Премиум";
+"subscription.restore" = "Восстановить покупку";
+"subscription.type" = "Тип подписки";
+"subscription.one-time" = "Разовая";
+"subscription.price" = "Цена";
+"subscription.next_payment" = "Дата следующего платежа";
+"subscription.purchase_time" = "Дата начала";
+"subscription.status" = "Статус";
+"subscription.manage" = "Управление подпиской";
+
+// Settings -> Support
+
+"settings.vip_support.description" = "Получите эксклюзивный доступ к нашей VIP-группе, где премиальные пользователи и команда Unstoppable Wallet работают сообща. Получайте прямую поддержку, обсуждайте будущие обновления и помогайте формировать развитие кошелька.";
+"settings.vip_support.start_chat" = "Присоединиться к VIP-группе";
+
+// Settings -> Contacts
+
+"contacts.title" = "Контакты";
+"contacts.list.search_placeholder" = "Поиск по имени";
+"contacts.list.not_found" = "У вас нет добавленных контактов";
+"contacts.list.not_found_search" = "Ничего не найдено";
+"contacts.add_new_contact" = "Добавить новый контакт";
+"contacts.update_contact.already_has_address" = "Выбранный контакт уже имеет адрес на %@. Это действие заменит адрес %@ на %@.";
+"contacts.update_contact.replace" = "Заменить";
+"contacts.list.addresses_count" = "Адреса: %d";
+"contacts.contact.new.title" = "Новый контакт";
+"contacts.contact.name.placeholder" = "Название";
+"contacts.contact.update.error.name_already_exist" = "Имя уже существует";
+"contacts.contact.add_address" = "Добавить адрес";
+"contacts.contact.delete" = "Удалить контакт";
+"contacts.contact.address.blockchains" = "Блокчейны";
+"contacts.contact.address.blockchain" = "Блокчейн";
+"contacts.contact.address.delete_address" = "Удалить адрес";
+
+"contacts.restore.restored" = "Восстановлено";
+"contacts.restore.parsing_error" = "Файл содержит неверные данные!";
+"contacts.restore.restore_error" = "Не удалось восстановить контакты";
+"contacts.restore.overwrite_alert.description" = "Это действие перезапишет ваши локальные контакты для платежей, а также копию в iCloud (если таковая имеется).";
+"contacts.restore.overwrite_alert.replace" = "Заменить";
+
+"contacts.add_address.title" = "Добавить адрес";
+"contacts.add_address.create_new" = "Создать новый контакт";
+"contacts.add_address.add_to_contact" = "Добавить в существующий контакт";
+"contacts.add_address.exist_address" = "Этот адрес уже используется для %@";
+
+"contacts.contact.delete_alert.title" = "Удалить контакт";
+"contacts.contact.delete_alert.description" = "Вы действительно хотите удалить этот контакт?";
+"contacts.contact.delete_alert.delete" = "Удалить";
+
+"contacts.contact.dismiss_changes.description" = "Вы уверены, что хотите отменить эти изменения?";
+"contacts.contact.dismiss_changes.discard_changes" = "Отменить изменения";
+"contacts.contact.dismiss_changes.keep_editing" = "Продолжить редактирование";
+
+"contacts.add_address.delete_alert.title" = "Удалить адрес";
+"contacts.add_address.delete_alert.description" = "Вы уверены, что хотите удалить этот адрес?";
+"contacts.add_address.delete_alert.delete" = "Удалить";
+
+// Contacts -> Settings
+
+"contacts.settings.title" = "Настройки";
+
+"contacts.settings.restore_contacts" = "Восстановить контакты";
+"contacts.settings.backup_contacts" = "Резерв. копирование контактов";
+
+"contacts.settings.icloud_sync" = "iCloud синхр.";
+"contacts.settings.description" = "Синхронизируйте контакты с iCloud для удобного резервного копирования и доступа с разных устройств.";
+"contacts.settings.lost_synchronization.description" = "Синхронизация iCloud утеряна. Пожалуйста, проверьте, что iCloud Storage включен на вашем устройстве.";
+"contacts.settings.merge_disclaimer" = "Ваши локальные платежные контакты будут объединены с данными, хранящимися в iCloud.";
+
+// Key Types
+
+"chart.time_duration.day" = "24ч";
+"chart.time_duration.week" = "7Д";
+"chart.time_duration.week2" = "2Н";
+"chart.time_duration.month" = "1M";
+"chart.time_duration.month3" = "3M";
+"chart.time_duration.halfyear" = "6M";
+"chart.time_duration.year" = "1Г";
+"chart.time_duration.year2" = "2Г";
+"chart.time_duration.year5" = "5Г";
+"chart.time_duration.all" = "ВСЕ";
+
+"chart.market_cap" = "Рын. капитализация";
+"chart.volume" = "Объём (за 24 ч)";
+"chart.circulation" = "В обороте";
+"chart.selected.volume" = "Объём";
+
+"chart.market.header" = "Рынок";
+"chart.market.market_cap" = "Рын. капитализация";
+"chart.market.volume" = "Объём (за 24 ч)";
+"chart.market.circulation" = "В обороте";
+"chart.market.total_supply" = "Макс.выпуск";
+
+"chart.performance.week_changes" = "Изменения (за 1Н)";
+"chart.performance.month_changes" = "Изменения (за 1М)";
+
+"chart.about.read_more" = "Читать далее";
+"chart.about.read_less" = "Скрыть";
+
+"coin_page.return_of_investments" = "ROI";
+
+// Create Wallet
+
+"create_wallet.title" = "Новый кошелек";
+"create_wallet.name" = "Имя кошелька";
+"create_wallet.advanced_setup" = "Доп. настройки";
+"create_wallet.create" = "Создать";
+"create_wallet.advanced_options" = "Расширенные настройки";
+"create_wallet.phrase_count" = "Фраза восстановления";
+"create_wallet.12_words" = "12 слов (рекомендуется)";
+"create_wallet.n_words" = "%@ слов";
+"create_wallet.word_list" = "Список слов";
+"create_wallet.passphrase" = "Кодовая фраза";
+"create_wallet.passphrase_optional" = "Пароль-фраза (необязательно)";
+"create_wallet.input.passphrase" = "Добавить пароль-фразу";
+"create_wallet.input.confirm" = "Подтвердить";
+"create_wallet.passphrase_description" = "Добавляет дополнительную защиту вашему кошельку. Требуется вместе с фразой восстановления для восстановления доступа.";
+"create_wallet.error.empty_passphrase" = "Поле для кодовой фразы не может быть пустым";
+"create_wallet.error.forbidden_symbols" = "Hold on there, cowboy! Let's stick to the symbols we know and love::A-Z a-z 0-9 ' \" ` & / ? ! : ; . , ~ * $ = + - [ ] ( ) { } < > \\ _ # @ | %";
+"create_wallet.error.invalid_confirmation" = "Пароль-фраза не совпадает";
+
+// Passkey Wallet Terms
+
+"passkey_terms.title" = "Условия Passkey-кошелька";
+
+"passkey_terms.device_icloud.title" = "Зависимость от устройства и iCloud";
+"passkey_terms.device_icloud.description" = "Для доступа требуется ваше устройство и iCloud. Потеря доступа может привести к потере средств.";
+
+"passkey_terms.cross_platform.title" = "Ограниченный кросс-платформенный доступ";
+"passkey_terms.cross_platform.description" = "Может не работать на устройствах, отличных от Apple.";
+
+"passkey_terms.responsibility.title" = "Ответственность";
+"passkey_terms.responsibility.description" = "Вы несёте ответственность за доступ к своему устройству и iCloud. Unstoppable не сможет восстановить этот кошелёк в случае потери доступа.";
+
+"passkey_terms.button" = "Я понимаю и продолжаю";
+
+// Restore Select
+
+"restore_select.title" = "Выберите блокчейны";
+"restore_select.description" = "Выберите блокчейны, которые вы хотите восстановить.";
+
+// Lock Info
+
+"lock_info.title" = "TimeLock";
+"lock_info.text" = "Отправитель отправил эти средства с временной блокировкой, которая истекает в указанную дату.\n\nНе волнуйтесь, полученные биткоины уже принадлежат вам, но до истечения срока блокировки вы не сможете потратить их в сети Bitcoin.";
+
+// Double Spend Info
+
+"double_spend_info.title" = "Двойная трата";
+"double_spend_info.header" = "Риск двойной траты! Существует другая транзакция в блокчейне, которая пытается использовать входные данные, используемые в этой транзакции. Только одна транзакция будет принята сетью";
+"double_spend_info.this_hash" = "Эта транзакция";
+"double_spend_info.conflicting_hash" = "Конфликтующая транзакция";
+
+// Relative Date
+"timestamp.days_ago" = "%luд назад";
+"timestamp.hours_ago" = "%luч назад";
+"timestamp.min_ago" = "%luмин назад";
+
+// Intro
+
+"intro.unchain_assets.title" = "Полный контроль над активами";
+"intro.unchain_assets.description" = "Контроль только у вас. Без ограничений со стороны третьих лиц.";
+"intro.go_borderless.title" = "Без границ";
+"intro.go_borderless.description" = "Свободный доступ к глобальным рынкам.";
+"intro.stay_private.title" = "Сохраняйте приватность";
+"intro.stay_private.description" = "Ваши данные остаются под вашим контролем.";
+
+// Education
+
+"education.title" = "Знания";
+"quiz.title" = "Криптотест";
+
+// Add Token
+
+"add_token.title" = "Добавить токен";
+"add_token.blockchain" = "Блокчейн";
+"add_token.already_added" = "Этот токен уже есть в списке";
+"add_token.invalid_contract_address" = "Недействительный адрес контракта";
+"add_token.invalid_ton_address" = "Неверный Ton адрес";
+"add_token.contract_address_not_found" = "Адрес контракта не найден в %@ блокчейне";
+"add_token.jetton_master_not_found" = "Jetton Master не найден в блокчейне %@";
+"add_token.input_placeholder.contract_address" = "Адрес контракта";
+"add_token.input_placeholder.asset_id" = "ID актива";
+"add_token.invalid_asset_id" = "Недопустимый ID актива";
+"add_token.input_placeholder.jetton_master_address" = "Jetton Master адрес";
+"add_token.input_placeholder.mint_address" = "Mint-адрес токена";
+"add_token.input_placeholder.xrp_currency" = "Код валюты.Эмитент";
+"add_token.invalid_xrp_currency" = "Неверная ссылка на токен XRP Ledger";
+"add_token.invalid_mint_address" = "Недействительный адрес Solana";
+"add_token.mint_address_not_found" = "Токен не найден в блокчейне %@";
+"add_token.coin_name" = "Название токена";
+"add_token.symbol" = "Символ";
+"add_token.decimals" = "Десятичные знаки";
+
+// Wallet Connect
+
+"wallet_connect.title" = "WalletConnect";
+"wallet_connect.error.invalid_url" = "Неверный URL-адрес";
+"wallet_connect.error.expired_url" = "Ссылка подключения истекла, сгенерируйте новую в dApp";
+"wallet_connect.active_account" = "Активный кошелек";
+"wallet_connect.network" = "Сеть";
+"wallet_connect.list.pending_requests" = "Ожидающие запросы";
+"wallet_connect.main.connect" = "Подключиться к %@";
+"wallet_connect.main.connected" = "Подключено к %@";
+"wallet_connect.main.premium_alert.title.risky" = "Опасность!";
+"wallet_connect.main.premium_alert.subtitle.deactivated" = "Защита от скамов отключена. Подключите Premium, чтобы защитить средства от непроверенных и фишинговых сайтов.";
+"wallet_connect.main.premium_alert.subtitle.risky" = "Сайт не проверен. Подключение может привести к фишингу и потере средств.";
+"wallet_connect.main.premium_alert.subtitle.not_available" = "Проверка защиты от скамов не удалась. Подключение разрешено, но домен может быть небезопасен.";
+"wallet_connect.scam_protection" = "Scam-защита";
+"wallet_connect.dapp_check" = "Проверка dApp";
+"wallet_connect.scam_protection.deactivated" = "Отключено";
+"wallet_connect.scam_protection.risky" = "Рискованно";
+"wallet_connect.scam_protection.secure" = "Безопасно";
+"wallet_connect.scam_protection.not_available" = "Нет данных";
+"wallet_connect.scam_protection.disabled" = "Отключено";
+"wallet_connect.networks" = "Сети";
+
+"wallet_connect.main.no_any_supported_chains" = "Нет поддерживаемых блокчейнов!";
+"wallet_connect.main.unsupported_chains" = "Некоторые блокчейны не поддерживаются!";
+"wallet_connect.connect_description" = "Нажимая \"Подтвердить\", вы разрешаете этому приложению просматривать ваш общедоступный адрес. Это важный шаг для защиты ваших данных от потенциальных рисков фишинга.";
+"wallet_connect.no_connection" = "Не удалось установить соединение. Попробуйте переподключиться снова.";
+"wallet_connect.button_reconnect" = "Повторное подключение";
+"wallet_connect.button_disconnect" = "Отсоединить";
+"ethereum_transaction.error.title" = "Ошибка";
+"transaction.error.insufficient_balance" = "Для отправки транзакции требуется %@.";
+"ethereum_transaction.error.insufficient_balance_with_fee" = "Текущий баланс %@ ниже суммы, необходимой для обработки этой транзакции, включая комиссию за транзакцию.";
+"ethereum_transaction.error.lower_than_base_gas_limit" = "Выбранное значение комиссии слишком низкое и будет отклонено!";
+"ethereum_transaction.error.nonce_already_in_block" = "Транзакция уже в блоке!";
+"ethereum_transaction.error.replacement_transaction_underpriced" = "Комиссия недостаточна для замены транзакции";
+"ethereum_transaction.error.transaction_underpriced" = "Комиссия недостаточна для отправки транзакции";
+"ethereum_transaction.error.tips_higher_than_max_fee" = "Максимальное вознаграждение не может быть меньше чаевых, так как максимальное вознаграждение включает чаевые.";
+"ethereum_transaction.error.reverted" = "Транзакция не может быть выполнена: %@";
+"wallet_connect.request_title" = "Вызов контракта";
+"wallet_connect.button.confirm" = "Подтвердить";
+"wallet_connect.button.expired" = "Истекло";
+"wallet_connect.sign.request_title" = "Запрос на подпись";
+"wallet_connect.transaction.title" = "Подтвердить транзакцию";
+"wallet_connect.sign_transaction.title" = "Подписать транзакцию";
+"wallet_connect.allowance.title" = "Разрешение на токены";
+"wallet_connect.allowance.description" = "%@ сможет перемещать эти токены от вашего имени.";
+"wallet_connect.allowance.amount" = "Сумма разрешения";
+"wallet_connect.sign.domain" = "Домен";
+"wallet_connect.sign.dapp_name" = "dApp";
+"wallet_connect.sign.message" = "Сообщение";
+"wallet_connect.request.transactions" = "Транзакции";
+"wallet_connect.request.signer" = "Подписант";
+"wallet_connect.solana.method_transfer" = "Перевод";
+"wallet_connect.solana.value" = "Значение";
+"wallet_connect.stellar.payment" = "Платёж";
+"wallet_connect.stellar.create_account" = "Создать аккаунт";
+"wallet_connect.stellar.account_merge" = "Объединить аккаунт";
+"wallet_connect.stellar.path_payment_send" = "Платёж по маршруту (Strict Send)";
+"wallet_connect.stellar.path_payment_receive" = "Платёж по маршруту (Strict Receive)";
+"wallet_connect.stellar.change_trust" = "Изменить доверие";
+"wallet_connect.stellar.manage_buy_offer" = "Управление ордером на покупку";
+"wallet_connect.stellar.manage_sell_offer" = "Управление ордером на продажу";
+"wallet_connect.stellar.passive_sell_offer" = "Создать пассивный ордер на продажу";
+"wallet_connect.stellar.set_options" = "Настроить параметры аккаунта";
+"wallet_connect.stellar.source" = "От";
+"wallet_connect.stellar.amount" = "Сумма";
+"wallet_connect.stellar.issuer" = "Эмитент";
+"wallet_connect.stellar.send_amount" = "Сумма отправки";
+"wallet_connect.stellar.send_max" = "Максимальная сумма отправки";
+"wallet_connect.stellar.receive_min" = "Минимальная сумма получения";
+"wallet_connect.stellar.receive_amount" = "Сумма получения";
+"wallet_connect.stellar.send_issuer" = "Эмитент отправляемого актива";
+"wallet_connect.stellar.receive_issuer" = "Эмитент получаемого актива";
+"wallet_connect.stellar.asset" = "Актив";
+"wallet_connect.stellar.pool_share" = "Доля в пуле ликвидности";
+"wallet_connect.stellar.limit" = "Лимит Trustline";
+"wallet_connect.stellar.selling_asset" = "Продаваемый актив";
+"wallet_connect.stellar.buying_asset" = "Покупаемый актив";
+"wallet_connect.stellar.selling_issuer" = "Эмитент продаваемого актива";
+"wallet_connect.stellar.buying_issuer" = "Эмитент покупаемого актива";
+"wallet_connect.stellar.buy_amount" = "Сумма покупки";
+"wallet_connect.stellar.sell_amount" = "Сумма продажи";
+"wallet_connect.stellar.buy_price" = "Цена (Продажа за Покупку)";
+"wallet_connect.stellar.sell_price" = "Цена (Покупка за Продажу)";
+"wallet_connect.stellar.offer_id" = "ID ордера";
+"wallet_connect.stellar.master_weight" = "Вес мастер-ключа";
+"wallet_connect.stellar.low_threshold" = "Низкий порог";
+"wallet_connect.stellar.medium_threshold" = "Средний порог";
+"wallet_connect.stellar.high_threshold" = "Высокий порог";
+"wallet_connect.stellar.set_flags" = "Установить флаги";
+"wallet_connect.stellar.clear_flags" = "Очистить флаги";
+"wallet_connect.stellar.inflation_destination" = "Адрес инфляции";
+"wallet_connect.stellar.home_domain" = "Домашний домен";
+"wallet_connect.stellar.signer_type" = "Тип подписанта";
+"wallet_connect.stellar.signer" = "Подписант";
+"wallet_connect.stellar.signer_weight" = "Вес подписанта";
+"wallet_connect.stellar.signer_payload" = "Полезная нагрузка подписанта";
+"wallet_connect.stellar.memo_id" = "ID мемо";
+"wallet_connect.stellar.memo_hash" = "Хеш мемо";
+"wallet_connect.stellar.memo_return_hash" = "Хеш возврата мемо";
+"wallet_connect.stellar.permissions.title" = "Разрешения аккаунта";
+"wallet_connect.stellar.permissions.description" = "Эта транзакция изменяет настройки аккаунта или разрешения на подпись. Внимательно проверьте подписанта, веса и пороги.";
+"wallet_connect.stellar.unknown.title" = "Неизвестные операции";
+"wallet_connect.stellar.unknown.description" = "Некоторые операции не могут быть полностью отображены. Подписывайте только если доверяете запрашивающему приложению и понимаете транзакцию.";
+"wallet_connect.solana.unknown_lookup_address" = "Неизвестно (таблица поиска адресов)";
+"wallet_connect.solana.hidden_recipient.title" = "Скрытый получатель";
+"wallet_connect.solana.hidden_recipient.text" = "Эта транзакция переводит средства на адрес, загруженный из таблицы поиска. Получатель не может быть отображён. Подписывайте только если доверяете этому dApp.";
+"wallet_connect.solana.unknown_instructions.title" = "Неизвестные инструкции";
+"wallet_connect.solana.unknown_instructions.text" = "Эта транзакция содержит дополнительные инструкции, последствия которых не отображаются. Подписывайте только если доверяете этому dApp.";
+"wallet_connect.solana.unreadable_transaction.title" = "Нечитаемая транзакция";
+"wallet_connect.solana.unreadable_transaction.text" = "Детали этой транзакции не удалось декодировать, поэтому вы не можете увидеть, что она делает: получатель, сумма и программы скрыты. Продолжайте только если полностью доверяете этому приложению.";
+"wallet_connect.verdict.token_swap_native_value" = "Этот свop токенов также отправляет нативные монеты";
+"wallet_connect.verdict.swap_router_unsupported" = "1inch не поддерживается в %@";
+"wallet_connect.verdict.swap_not_canonical_router" = "Своп 1inch направлен не на официальный роутер";
+"wallet_connect.verdict.missing_signer" = "В запросе не указан адрес подписи";
+"wallet_connect.verdict.malformed_signer" = "Адрес подписи имеет неверный формат";
+"wallet_connect.verdict.signer_not_approved" = "Адрес подписи не одобрен для %@";
+"wallet_connect.verdict.chain_not_in_session" = "Сеть %@ не входит в одобренную сессию";
+"wallet_connect.verdict.origin_scam" = "Этот dApp отмечен как мошенничество";
+"wallet_connect.verdict.origin_invalid" = "Источник dApp не совпадает с подтверждённым доменом";
+"wallet_connect.verdict.typed_data_no_chain" = "Типизированные данные не содержат идентификатор сети, подпись может быть воспроизведена в других сетях";
+"wallet_connect.verdict.typed_data_chain_not_approved" = "Идентификатор сети %@ типизированных данных не одобрен";
+"wallet_connect.verdict.eth_sign_blind_hash" = "eth_sign по необработанному 32-байтному хешу является слепым подписанием";
+"wallet_connect.verdict.eth_sign_unreadable" = "Сообщение eth_sign не является читаемым текстом";
+"wallet_connect.verdict.solana_message_is_transaction" = "Это сообщение является замаскированной транзакцией, подписание авторизует её";
+"wallet_connect.verdict.solana_message_unreadable" = "Сообщение solana_signMessage не является читаемым текстом";
+"wallet_connect.verdict.permit_unlimited" = "Подписание позволяет %@ перемещать любое количество этого токена из вашего кошелька в любое время, пока разрешение не будет отозвано";
+"wallet_connect.sign_transaction.description" = "%@ получит подписанную транзакцию и сможет отправить её в сеть в любое время.";
+"wallet_connect.connect.title" = "Подключиться к %@";
+"wallet_connect.session.title" = "Подключено к %@";
+"wallet_connect.connect.wallet" = "Кошелёк";
+"wallet_connect.connect.description" = "Подключаясь, вы разрешаете этому приложению просматривать ваш публичный адрес.";
+"wallet_connect.connect.unsupported" = "Этот dApp требует сети или методы, которые этот кошелёк не поддерживает";
+"wallet_connect.defense.safe.title" = "Безопасно";
+"wallet_connect.defense.safe.text" = "Я проверил. Этот dApp безопасен для подключения.";
+"wallet_connect.defense.danger.title" = "Опасность!";
+"wallet_connect.defense.danger.text" = "Этот dApp не верифицирован. Подключение может подвергнуть ваши средства риску.";
+"wallet_connect.defense.scam.title" = "Известное мошенничество!";
+"wallet_connect.defense.scam.text" = "Этот сайт находится в списке известных вредоносных доменов. Подключение с большой вероятностью приведёт к потере средств.";
+"wallet_connect.defense.attention.title" = "Внимание!";
+"wallet_connect.defense.attention.text" = "Вы можете подключиться к поддельному сайту и потерять средства. Активируйте меня для защиты.";
+"wallet_connect.defense.activate" = "Активировать";
+"wallet_connect.defense.loading" = "Проверка этого dApp…";
+"wallet_connect.defense.not_available" = "Проверка dApp сейчас недоступна";
+"wallet_connect.sign.request_type" = "Тип запроса";
+"wallet_connect.sign.contract" = "Контракт";
+"wallet_connect.sign.network" = "Сеть";
+"wallet_connect.list.requests" = "Запросы";
+"wallet_connect.list.request.sign" = "Подписать";
+"wallet_connect.list.request.confirm" = "Подтвердить";
+"wallet_connect.list.request.approve" = "Одобрить";
+"wallet_connect.list.disconnect.title" = "Отключить %@";
+"wallet_connect.list.disconnect.description" = "Вы уверены, что хотите удалить это подключение?";
+"wallet_connect.error.invalid_url.title" = "Недействительный URL";
+"wallet_connect.error.invalid_url.description" = "Невозможно подключиться по этой ссылке. Проверьте её и попробуйте снова.";
+"wallet_connect.error.request_failed.title" = "Ошибка запроса";
+"wallet_connect.error.request_failed.description" = "Что-то пошло не так, и запрос не удалось выполнить";
+"wallet_connect.verify.mismatch.title" = "Обнаружена подмена!";
+"wallet_connect.verify.mismatch.text" = "Этот запрос исходит от %@, что не совпадает с заявленным сайтом. Это распространённый метод фишинга.";
+"wallet_connect.verify.mismatch.no_origin" = "Этот запрос исходит от другого сайта, чем заявленный. Это распространённый метод фишинга.";
+"wallet_connect.verify.unknown.title" = "Неподтверждённый сайт";
+"wallet_connect.verify.unknown.text" = "Личность этого сайта не удалось подтвердить. Внимательно проверьте адрес перед подключением.";
+"button.try_again" = "Повторить";
+
+"wallet_connect.send.transaction" = "Отправить транзакцию";
+
+"wallet_connect_list.title" = "WalletConnect";
+"wallet_connect.list.empty_view_text" = "Нет активных сессий";
+
+"wallet_connect_list.new_connection" = "Новое соединение";
+
+"wallet_connect.no_account.description" = "Вам нужно создать или импортировать кошелек перед использованием WalletConnect.";
+
+"wallet_connect.non_supported_account.description" = "Ваш текущий тип кошелька %@ не поддерживает WalletConnect";
+"wallet_connect.non_supported_account.switch" = "Перекл.";
+
+// Ton Connect
+
+"ton_connect.list.new_connection" = "Новое соединение";
+"ton_connect.list.no_connected_apps" = "Нет подключенных приложений";
+"ton_connect.list.disconnect_app" = "Отвязать приложение";
+"ton_connect.list.disconnect_app.description" = "Вы уверены, что хотите отключиться от \"%@\"?";
+"ton_connect.list.disconnect_app.disconnect" = "Отсоединить";
+"ton_connect.connect.url" = "URL";
+"ton_connect.connect.wallet" = "Кошелек";
+"ton_connect.connect.no_eligible_wallets" = "Нет подходящих кошельков";
+"ton_connect.connect.warning" = "Нажимая \"Подтвердить\", вы разрешаете этому приложению просматривать ваш общедоступный адрес. Это важный шаг для защиты ваших данных от потенциальных рисков фишинга.";
+"ton_connect.connect.connect" = "Подключиться";
+"ton_connect.connect.reject" = "Отклонить";
+"ton_connect.invalid_transaction" = "Недействительная транзакция";
+
+// App Status
+
+"app_status.title" = "Статус приложения";
+"app_status.application_status" = "Статус приложения";
+"app_status.linked_wallets" = "Связанные кошельки";
+"app_status.version_history" = "История версий";
+"app_status.blockchain_status" = "Статус блокчейна";
+
+// FAQ
+
+"faq.title" = "FAQ";
+
+// Status Info
+
+"status_info.title" = "Статус";
+"status_info.pending.title" = "В обработке";
+"status_info.pending.content" = "Транзакция еще не подтверждена в блокчейне. Транзакции, отправленные с рекомендованной или более высокой комиссией, обычно обрабатываются в течение  минут. Транзакции, отправленные с низкой комиссией, могут обрабатываться в течение нескольких часов или дней и даже отклоняться. Учтите, что обновление статуса каждой транзакции, отображаемого в интерфейсе кошелька %@, обычно происходит с небольшой задержкой. ";
+"status_info.processing.title" = "В процессе";
+"status_info.processing.content" = "Транзакция уже включена в блокчейн, но пока не обработана. На данном этапе транзакции считаются завершенными для небольших платежей. Что касается завершения обработки более крупных транзакций, стоит дождаться смены статуса.";
+"status_info.completed.title" = "Завершено";
+"status_info.confirmed.content" = "Транзакция завершена и считается постоянной и необратимой.";
+"status_info.failed.title" = "Не удалось";
+"status_info.failed.content" = "Транзакция не была обработана и передача средств не произошла. В зависимости от причины неудачи, некоторые неудачные транзакции могут использовать комиссию за транзакцию. Транзакции, которые были заменены или отменены другой транзакцией, не потребляют транзакционные сборы и также будут показаны как \"не удалось\". Приложение %@ не может показать причину неудачных транзакций, но пользователи могут посмотреть это в etherscan.io.";
+
+// Manage Accounts
+
+"manage_accounts.n_words" = "%@ слов";
+"manage_accounts.n_words_with_passphrase" = "%@ слов с кодовой фразой";
+
+// Manage Account
+
+"manage_account.name" = "Название";
+"manage_account.recovery_phrase" = "Фраза восстановления";
+"manage_account.public_keys" = "Публичные ключи";
+"manage_account.private_keys" = "Приватные ключи";
+"manage_account.backup_recovery_phrase" = "Ручное резервное копирование";
+"manage_account.cloud_backup_recovery_phrase" = "Резерв. копирование в iCloud";
+"manage_account.cloud_delete_backup_recovery_phrase" = "Удалить резерв. копию из iCloud";
+"manage_account.manual_backup_required" = "Требуется ручное создание резерв.копии";
+"manage_account.manual_backup_required.description" = "Чтобы безопасно удалить резервную копию в iCloud, вам необходимо сначала сделать резервную копию фразы восстановления вручную.";
+"manage_account.manual_backup_required.button" = "Сделать резерв. копию";
+"manage_account.unlink" = "Отключить кошелек";
+"manage_account.backup.no_backup_yet_description" = "Завершите одну из опций резервного копирования кошелька, чтобы начать использовать кошелек.";
+"manage_account.backup.has_backup_description" = "Рекомендуется создать ручную резервную копию для каждого кошелька.";
+
+"manage_account.cloud_delete_backup_recovery_phrase.description" = "Вы уверены, что хотите удалить резервную копию кошелька из iCloud?";
+// Manage Account -> Public Keys
+
+"public_keys.title" = "Публичные ключи";
+"public_keys.evm_address" = "EVM адрес";
+"public_keys.evm_address.description" = "Позволяет отслеживать кошельки с активами на Ethereum, Binance Smart Chain и других блокчейнах на базе EVM, только для чтения.";
+"public_keys.tron_address" = "Адрес TRON";
+"public_keys.tron_address.description" = "Позволяет отслеживать в режиме только для чтения кошельки с активами в блокчейне TRON.";
+"public_keys.account_extended_public_key" = "Расширенный публичный ключ аккаунта";
+"public_keys.account_extended_public_key.description" = "Позволяет осуществлять мониторинг кошельков, содержащих Bitcoin и другие криптовалюты на основе UTXO (например, Litecoin, Bitcoin Cash, Dash и т.д.), только для чтения.";
+"public_keys.monero_public_key" = "Публичные ключи Monero";
+"public_keys.monero_public_key.description" = "Позволяет в режиме «только для чтения» отслеживать кошельки с активами Monero (XMR), без возможности их тратить.";
+
+// Manage Account -> Private Keys
+
+"private_keys.title" = "Приватные ключи";
+"private_keys.evm_private_key" = "Приватный ключ EVM";
+"private_keys.evm_private_key.description" = "Предоставляет полный контроль над активами в сетях, совместимых с EVM (например, Ethereum, BNB Smart Chain, Polygon, Avalanche) в данном кошельке.";
+"private_keys.tron_private_key" = "Приватный ключ Tron";
+"private_keys.tron_private_key.description" = "Предоставляет полный контроль над активами в сети Tron в этом кошельке.";
+"private_keys.stellar_secret_key" = "Секретный ключ Stellar";
+"private_keys.stellar_secret_key.description" = "Предоставляет полный контроль над активами в сети Stellar в данном кошельке.";
+"private_keys.bip32_root_key" = "BIP32 Root ключ";
+"private_keys.bip32_root_key.description" = "Мастер-ключ кошелька. Предоставляет полный контроль над всеми производными аккаунтами и активами.";
+"private_keys.account_extended_private_key" = "Расширенный приватный ключ аккаунта";
+"private_keys.account_extended_private_key.description" = "Предоставляет полный контроль над Bitcoin и другими активами на основе UTXO (например, Litecoin, Bitcoin Cash, Dash) в данном кошельке.";
+"private_keys.monero_private_key" = "Приватные ключи Monero";
+"private_keys.monero_private_key.description" = "Предоставляет полный контроль над активами Monero (XMR) в данном кошельке, включая возможность тратить средства.";
+
+// Manage Account -> EVM Address
+
+"evm_address.title" = "EVM адрес";
+"tron_address.title" = "Адрес TRON";
+
+// Birthday Height
+
+"birthday_height.title" = "Блок создания кошелька";
+
+// Birthday Input
+
+"birthday_input.description" = "Введите блок создания кошелька для ускорения синхронизации.";
+"birthday_input.description.rescan" = "Вы можете изменить высоту блока или выбрать приблизительную дату, чтобы повторно просканировать историю транзакций.";
+"birthday_input.block_date" = "Дата блока";
+"birthday_input.invalid_block" = "Некорректный блок";
+"birthday_input.rescan" = "Повторное сканирование";
+"birthday_input.picker.select_date" = "Выбрать дату";
+"birthday_input.picker.description" = "Выберите приблизительную дату создания кошелька. Высота блока будет рассчитана автоматически.";
+
+// EVM Network
+
+"evm_network.rpc_source" = "Источник RPC";
+"evm_network.added" = "Добавлен";
+"evm_network.add_new" = "Добавить новый";
+"evm_network.description" = "Выберите источник данных для восстановления кошелька с транзакциями.";
+
+// Add RPC Source
+
+"add_evm_sync_source.title" = "Добавить источник RPC";
+"add_evm_sync_source.name" = "Название";
+"add_evm_sync_source.rpc_url" = "RPC URL";
+"add_evm_sync_source.basic_auth" = "Базовая авторизация (опц.)";
+"add_evm_sync_source.warning.url_exists" = "RPC Источник с таким URL уже существует";
+"add_evm_sync_source.error.invalid_url" = "Введенный URL-адрес неверен. Допустимый url должен иметь одну из следующих схем: https, wss";
+
+// Monero Node
+
+"monero_network.node" = "Узел";
+"monero_network.added" = "Добавлен";
+"monero_network.add_new" = "Добавить новый";
+"monero_network.description" = "Выберите ноду, которую приложение Unstoppable будет использовать для синхронизации кошелька(ов).";
+"monero_network.auto_select" = "Автоматический выбор ноды";
+"monero_network.auto_select.description" = "Подключиться к самой быстрой актуальной ноде";
+"monero_network.unreachable" = "Недоступен";
+"add_monero_node.error.port_required" = "URL должен содержать порт";
+"monero.account" = "Аккаунт";
+"monero.accounts.title" = "Аккаунты";
+"monero.accounts.description" = "Аккаунты — это отдельные разделы внутри одного кошелька Monero. Отображаемые балансы, адреса и транзакции принадлежат активному аккаунту. Перевод средств между аккаунтами требует ончейн-транзакции.";
+"monero.accounts.new" = "Новый аккаунт";
+"monero.accounts.rename" = "Переименовать";
+"monero.accounts.name_placeholder" = "Имя (необязательно)";
+"monero_network.settings.title" = "Настройки узла";
+"monero_network.settings.description" = "Доверенная нода – При включении кошелёк доверяет выбранной ноде и принимает её данные без дополнительной проверки. \n\nВкл → Транзакции отображаются как ожидающие сразу после отправки (более быстрая синхронизация, но меньшая конфиденциальность и большая зависимость от ноды).\n\nВыкл → Транзакции отображаются только после подтверждений сети (медленнее, но безопаснее и конфиденциальнее).";
+"monero_network.settings.trust" = "Доверять узлу";
+
+// Add RPC Source
+
+"add_monero_node.title" = "Добавить ноду";
+"add_monero_node.name" = "Название";
+"add_monero_node.node_url" = "URL ноды";
+"add_monero_node.login" = "Логин";
+"add_monero_node.password" = "Пароль";
+"add_monero_node.warning.url_exists" = "Нода с таким URL уже существует";
+"add_monero_node.error.invalid_url" = "Введённый URL недействителен. Корректный URL должен использовать схему https";
+
+"zano_network.node" = "Нода";
+"zano_network.added" = "Добавлено";
+"zano_network.add_new" = "Добавить новый";
+"zano_network.description" = "Выберите ноду, которую приложение Unstoppable будет использовать для синхронизации кошелька(ов).";
+
+"add_zano_node.title" = "Добавить ноду";
+"add_zano_node.node_url" = "URL ноды";
+"add_zano_node.warning.url_exists" = "Нода с таким URL уже существует";
+"add_zano_node.error.invalid_url" = "Введённый URL недействителен";
+
+"zcash_network.node" = "Сервер";
+"zcash_network.added" = "Добавлен";
+"zcash_network.add_new" = "Добавить новый";
+"zcash_network.description" = "Выберите сервер lightwallet, который приложение Unstoppable будет использовать для синхронизации кошелька(ов).";
+"zcash_network.auto_select" = "Автовыбор сервера";
+"zcash_network.auto_select.description" = "Подключиться к самому быстрому актуальному серверу";
+"zcash_network.unreachable" = "Недоступен";
+"xrp_network.description" = "Выберите ноду, которую приложение Unstoppable будет использовать для синхронизации кошелька(ов).";
+"near-protocol_network.description" = "Выберите ноду, которую приложение Unstoppable будет использовать для синхронизации кошелька(ов).";
+
+"add_zcash_node.title" = "Добавить сервер";
+"add_zcash_node.description" = "Введите адрес сервера lightwalletd (хост или хост:порт).";
+"add_zcash_node.node_url" = "Адрес сервера";
+"add_zcash_node.warning.url_exists" = "Сервер с таким адресом уже существует";
+"add_zcash_node.error.invalid_url" = "Введённый адрес недействителен. Используйте хост или хост:порт";
+
+// Send Settings
+
+"evm_send_settings.nonce" = "Nonce транзакции";
+"evm_send_settings.nonce.info" = "Nonce - это уникальное целочисленное значение для транзакции в кошельке пользователя. Обычно оно увеличивается с каждой транзакцией и не нуждается в изменении. Продвинутые пользователи могут установить его равным nonce отложенной транзакции, чтобы отменить и заменить эту транзакцию, при условии, что новая транзакция имеет достаточно большую плату, чтобы старая не была подтверждена вместо нее (например, они могут захотеть ускорить ее подтверждение или полностью изменить параметры транзакции). Когда несколько ожидающих транзакций имеют одинаковый nonce, подтверждается только одна, обычно с наибольшей комиссией.";
+"evm_send_settings.nonce.errors.already_in_use" = "Использованый Nonce";
+"evm_send_settings.nonce.errors.already_in_use.info" = "Выполненная транзакция с таким nonce уже существует.";
+
+"fee_settings" = "Доп. настройки";
+"fee_settings.title" = "Настройки комиссии";
+"fee_settings.fee" = "Комиссия";
+"fee_settings.fee.info" = "Блокчейн требует от пользователей оплаты сетевых сборов при отправке транзакций. Эти сборы выше, когда в сети происходит много транзакций.";
+"fee_settings.fee_rate" = "Комиссия";
+"fee_settings.fee_rate.description" = "Это рекомендуемое значение для попадания в следующие 2 блока";
+"fee_settings.inputs_outputs" = "Вводы/Выводы";
+"fee_settings.inputs_outputs.description" = "Изменяет структуру входов и выходов транзакции.";
+"fee_settings.transaction_settings" = "Настройки транзакций";
+"fee_settings.transaction_settings.description" = "Затрудните отслеживание транзакции %@, изменив способ структурирования транзакций.";
+"fee_settings.replace_by_fee" = "Изменить комиссию";
+"fee_settings.replace_by_fee.description" = "Эта опция позволяет повторно отправить застрявшую транзакцию, увеличивая сумму комиссии.";
+"fee_settings.time_lock" = "TimeLock";
+"fee_settings.time_lock.description" = "TimeLock работает только при отправке на адреса BIP44 (начинающиеся с 1).";
+"fee_settings.time_lock.not_applied" = "Не применяется к приватной отправке и Cross Pay.";
+
+"fee_settings.network_fee" = "Сетевая комиссия";
+"fee_settings.network_fee.info" = "Ориентировочная стоимость отправки данной транзакции по сети.";
+"fee_settings.zcash_marginal_fee" = "Предельная комиссия";
+"fee_settings.zcash_marginal_fee.info" = "Предельная комиссия — это сумма в затоши, уплачиваемая за каждый выход, используемый транзакцией.\n\nЕсли кошелёк использует много мелких выходов, общая сетевая комиссия будет выше.";
+"fee_settings.l1_fee" = "L1 комиссия";
+"fee_settings.l1_fee.info" = "Оценочная стоимость отправки указанной транзакции по сети уровня 1.";
+"fee_settings.gas_limit" = "Gas Limit";
+"fee_settings.gas_limit.info" = "Единица сложности транзакций - газ, она варьирует в зависимости от выполняемого смарт-контракта. Лимит газа - это предполагаемый максимальный размер газа, необходимый для выполнения смарт-контракта. Обычно используется меньшее количество газа.";
+
+"fee_settings.gas_price" = "Gas Price";
+"fee_settings.gas_price.info" = "Комиссия за сетевую транзакцию измеряется в единицах газа. Цена газа – это сумма, которую пользователь готов заплатить за единицу газа. Когда сеть занята, цены на газ повышаются, а во время простоя они наоборот снижаются. Слишком низкая цена газа зачастую является основанием для длительного сохранения отложенного статуса транзакции.";
+
+"fee_settings.base_fee" = "Базовая комиссия";
+"fee_settings.base_fee.info" = "Сетевой протокол определяет базовую стоимость газа для каждого блока, которая называется базовая ставка комиссии. Он варьирует в зависимости от уровня загрузки сети от блока к блоку. В следующем блоке он может увеличиться или уменьшиться не более чем на 12.5%, что делает взимаемый тариф более предсказуемым. Здесь отражена базовая ставка комиссии текущего блока.";
+"fee_settings.max_fee_rate" = "Top Dollar Rate";
+"fee_settings.max_fee_rate.info" = "Это максимальная общая цена газа, которую пользователь готов заплатить. Она должна покрывать базовую тарифную ставку сети и максимальный приоритетный тариф. Указанное здесь значение предлагается на основе оценки суммы базовой тарифной ставки следующего блока и максимального приоритетного тарифа, выбранного пользователем. Фактический размер платёжного тарифа обычно меньше. Снижение настройки текущего базового тарифа ограничит оплачиваемую сумму тарифа, но приведет к удлинению периода ожидания подтверждения транзакции или даже к ее подвисанию.";
+"fee_settings.tips" = "Макс. приоритет. комиссия";
+"fee_settings.tips.info" = "Пользователи платят приоритетную комиссию, в целях ускорения процесса подтверждения транзакции. Иногда эти тарифы называются чаевыми. Максимальный размер приоритетного сбора - это максимальная дополнительная цена за газ, которую пользователь готов оплатить поверх базовой ставки комиссии. Приведенная здесь стоимость определяется исходя из прогнозируемых сетевых условий. Фактический размер приоритетного тарифа будет меньше. Обнуление этого тарифа может привести к удлинению периода ожидания подтверждения транзакции ввиду её размещения в конце очереди незавершенных транзакций ото всех пользователей.";
+
+"fee_settings.errors.insufficient_balance" = "Недостаточный баланс";
+"fee_settings.errors.unexpected_error" = "Непредвиденная ошибка";
+"fee_settings.errors.insufficient_balance.info" = "Текущий баланс %@ ниже суммы, необходимой для обработки этой транзакции, включая комиссию за транзакцию.";
+"fee_settings.errors.low_max_fee" = "Низкая комиссия";
+"fee_settings.errors.low_max_fee.info" = "Установленная сумма комиссии недостаточно для обработки этой транзакции.";
+"fee_settings.errors.invalid_value" = "Недопустимое значение";
+"fee_settings.errors.zcash_marginal_fee_too_low" = "Значение комиссии слишком низкое.";
+"fee_settings.errors.zcash_marginal_fee_too_high" = "Значение комиссии слишком высокое.";
+"fee_settings.errors.nonce_already_in_block" = "Не удается заменить транзакцию.";
+"fee_settings.errors.replacement_transaction_underpriced" = "Низкая комиссия на замену транзакции";
+"fee_settings.errors.transaction_underpriced" = "Низкая комиссия за транзакцию";
+"fee_settings.errors.tips_higher_than_max_fee" = "Слишком низкая макс. комиссия";
+"fee_settings.errors.zero_amount.info" = "Невозможно отправить 0 TRX";
+"fee_settings.warning.risk_of_getting_stuck" = "Рискованно";
+"fee_settings.warning.risk_of_getting_stuck.info" = "Обработка транзакции может отложиться на некоторое время, или транзакцию могут полностью отклонить.";
+"fee_settings.warning.overpricing" = "Слишком высокая комиссия";
+"fee_settings.warning.overpricing.info" = "Установленная комиссия за транзакцию больше чем требуется для обработки этой транзакции.";
+
+// Watch Address
+
+"watch_address.title" = "Просмотр кошелька";
+"watch_address.name" = "Имя кошелька";
+"watch_address.watch" = "Смотреть";
+"watch_address.address" = "Адрес";
+"watch_address.error.not_supported" = "Формат адреса не поддерживается";
+"watch_address.error.address_required" = "Введите адрес, чтобы продолжить";
+"watch_address.error.non_public_key" = "Просмотр по приватному ключу не разрешён";
+"watch_address.error.not_supported_derived_type" = "Неподдерживаемый тип";
+"watch_address.watch_data.placeholder" = "Вставьте свой публичный адрес или XPUB";
+"watch_address.choose_blockchains" = "Выбрать блокчейны";
+"watch_address.choose_coins" = "Выбрать монеты";
+"watch_address.view_key.placeholder" = "Приватный ключ просмотра";
+"watch_address.view_key.error.required" = "Для просмотра кошельков Monero требуется приватный ключ просмотра.";
+"watch_address.view_key.error.invalid" = "Недействительный ключ просмотра";
+"watch_address.birthday_height.placeholder" = "Высота восстановления (0000000)";
+"watch_address.birthday_height.error.invalid" = "Недействительная высота восстановления";
+"watch_address.monero_warning.description" = "Кошелёк Monero в режиме «только для просмотра» отображает только входящие транзакции. Отображаемый баланс может быть неточным.";
+
+// Nft Collections
+
+"nft_collections.title" = "NFT";
+"nft_collections.price_mode" = "Режим цены";
+"nft_collections.last_sale" = "Последняя продажа";
+"nft_collections.average_7d" = "Средн. 7Д";
+"nft_collections.average_30d" = "Средн. 30Д";
+"nft_collections.on_sale" = "В продаже";
+"nft_collections.empty" = "В вашем кошельке нет NFT";
+
+// Nft Asset
+
+"nft_asset.tab.overview" = "Обзор";
+"nft_asset.tab.activity" = "Активность";
+
+"nft_asset.last_sale" = "Последняя продажа";
+"nft_asset.average_7d" = "Среднее за 7 дней";
+"nft_asset.average_30d" = "Среднее за 30 дней";
+"nft_asset.floor_price" = "Минимальная цена";
+"nft_asset.on_sale" = "В продаже";
+"nft_asset.on_auction" = "На аукционе";
+"nft_asset.until_date" = "до %@";
+"nft_asset.buy_now" = "Купить сейчас";
+"nft_asset.minimum_bid" = "Мин. cтавка";
+"nft_asset.best_offer" = "Лучшее предложение";
+"nft_asset.properties" = "Параметры";
+"nft_asset.description" = "Описание";
+"nft_asset.details" = "Подробности";
+"nft_asset.details.contract_address" = "Адрес контракта";
+"nft_asset.details.token_id" = "ID токена";
+"nft_asset.details.token_standard" = "Стандарт Токена";
+"nft_asset.details.blockchain" = "Блокчейн";
+"nft_asset.links" = "Ссылки";
+"nft_asset.links.website" = "Веб-сайт";
+
+// Nft Collection
+
+"nft_collection.tab.overview" = "Обзор";
+"nft_collection.tab.assets" = "Элементы";
+"nft_collection.tab.activity" = "Активность";
+
+"nft_collection.overview.description" = "Описание";
+"nft_collection.overview.contracts" = "Контракты";
+"nft_collection.overview.links" = "Ссылки";
+"nft_collection.overview.links.website" = "Веб-сайт";
+
+"nft_collection.overview.owners" = "Владельцы";
+"nft_collection.overview.items" = "Элементы";
+"nft_collection.overview.24h_volume" = "Объем торгов (24ч)";
+"nft_collection.overview.today_sellers" = "Продавцы сегодня";
+"nft_collection.overview.floor_price" = "Минимальная цена";
+"nft_collection.overview.royalty" = "Вознаграждение";
+"nft_collection.overview.inception_date" = "Дата старта";
+
+"nft.activity.contracts" = "Контракты";
+"nft.activity.empty_list" = "Нет активности";
+"nft.activity.event_types" = "Типы событий";
+"nft.activity.event_type.all" = "Все события";
+
+// Subscription Info
+
+"subscription_info.title" = "Премиум-функции";
+"subscription_info.info1.title" = "Анализ криптовалют";
+"subscription_info.info1.text" = "Найдите перспективные возможности, избегайте мошенничества и максимизируйте свою прибыль в динамичном мире криптовалют.";
+"subscription_info.info2.title" = "Индикаторы";
+"subscription_info.info2.text" = "Найдите перспективные возможности, избегайте мошенничества и максимизируйте свою прибыль в динамичном мире криптовалют.";
+"subscription_info.info3.title" = "Персональная поддержка";
+"subscription_info.info3.text" = "Найдите перспективные возможности, избегайте мошенничества и максимизируйте свою прибыль в динамичном мире криптовалют.";
+"subscription_info.get_premium" = "Получить Премиум";
+"subscription_info.already_have" = "У меня уже есть премиум";
+
+// Activate Subscription
+
+"activate_subscription.title" = "Активировать";
+"activate_subscription.wallet" = "Кошелек";
+"activate_subscription.address" = "Адрес";
+"activate_subscription.message" = "Сообщение для подписи";
+"activate_subscription.sign" = "Подписать";
+"activate_subscription.activating" = "Активация...";
+"activate_subscription.failed_to_activate" = "Не удалось активировать подписку";
+"activate_subscription.activated" = "Активировано";
+"activate_subscription.no_subscriptions" = "Ваш адрес кошелька не имеет подписки на премиум-функции. Вам необходимо ее приобрести, чтобы активировать подписку.";
+
+// Launch
+
+"launch.failed_to_launch" = "Не удалось запустить приложение из-за внутренней ошибки. Попробуйте перезапустить приложение или сообщите об ошибке нашей службе поддержки.";
+"launch.failed_to_launch.report" = "Пожаловаться";
+
+// Tron
+
+"tron.send.activation_fee" = "Комиссия за активацию";
+"tron.send.resources_consumed" = "Расходуемые ресурсы";
+"tron.send.bandwidth" = "Bandwidth";
+"tron.send.energy" = "Energy";
+"tron.send.fee.info" = "Ориентировочные затраты на отправку данной транзакции по сети (без учёта energy, Bandwidth и комиссии за активацию) предполагаются";
+"tron.send.resources_consumed.info" = "Bandwidth - это единица, которая измеряет размер байт транзакции, хранящихся в базе данных блокчейна. Чем больше транзакция, тем больше bandwidth будет потребляться.\n\nEnergy — это единица, измеряющая количество вычислений, требуемых виртуальной машиной TRON для выполнения конкретных операций в сети TRON.\n\nПоскольку транзакции смарт-контракта требуют выполнения вычислительных ресурсов, каждая сделка по контракту требует оплаты energy комиссии.";
+"tron.send.activation_fee.info" = "Передача токенов TRX или TRC-10 на адрес неактивного аккаунта активирует его.";
+
+// No Passcode
+
+"no_passcode.info_text" = "Это приложение требует, чтобы на телефоне был включен пароль (блокировка экрана).\n\nВы можете включить его в настройках iOS.\n\nОбратите внимание, что если вы отключили PIN-код на уровне операционной системы, меры безопасности для безопасного хранения данных на вашем телефоне сделали ранее сохраненные данные недействительными. Вам нужно будет восстановить ключи вашего кошелька, чтобы вернуться к вашему кошельку.";
+"cannot_check_passcode.info_text" = "Невозможно проверить состояние кода доступа (блокировки экрана). Пожалуйста, перезапустите приложение.";
+"jailbreak.info_text" = "Команда Unstoppable рекомендует использовать приложение только на не рутированных (не взломанных) телефонах.\n\nОбратите внимание, что при использовании рутированного устройства приложение уже не может гарантировать безопасность ваших криптовалют от вредоносного программного обеспечения.";
+
+// Transaction Filter
+
+"transaction_filter.title" = "Фильтр";
+"transaction_filter.description" = "Фильтрация по контактам работает на %@ блокчейнах. Ниже показаны подходящие контакты";
+
+"transaction_filter.blockchain" = "Блокчейн";
+"transaction_filter.all_blockchains" = "Все блокчейны";
+"transaction_filter.coin" = "Токен";
+"transaction_filter.all_coins" = "Все токены";
+"transaction_filter.contact" = "Kонтакты";
+"transaction_filter.all_contacts" = "Все контакты";
+"transaction_filter.hide_suspicious_txs" = "Скрыть подозрительные транзакции";
+"transaction_filter.hide_suspicious_txs.description" = "Скрывает подозрительные мелкие переводы, часто используемые в фишинговых атаках.";
+
+// Purchases
+
+"premium.cell.title" = "Премиум";
+"premium.cell.description" = "Улучшите свой опыт с %@ функциями!";
+"premium.cell.description.key" = "Премиум";
+"premium.cell.try" = "Попробовать БЕСПЛАТНО";
+
+"mini_app.cell.title" = "Мини Апп";
+"mini_app.cell.description" = "Проходите тесты, выполняйте задания и зарабатывайте токены!";
+
+"purchases.title" = "Премиум";
+"purchases.description" = "Выберите план";
+"purchases.type.pro" = "Pro";
+"purchases.type.vip" = "VIP";
+
+// Defense System
+"purchases.defense_system" = "Система защиты";
+"purchases.secure_send" = "Безопасная отправка";
+"purchases.secure_send.description" = "Предупреждает и защищает от отправки средств на опасные адреса.";
+"purchases.secure_send.info" = "Проверяет адрес получателя и предупреждает о риске перед отправкой средств.";
+"purchases.scam_protection" = "Скам-защита";
+"purchases.scam_protection.description" = "Обнаруживает поддельные и вредоносные dApps перед подключением.";
+"purchases.scam_protection.info" = "Обнаруживает поддельные dApp до подключения. Предотвращает фишинг и защищает активы.";
+"purchases.swap_protection" = "Защита обмена";
+"purchases.swap_protection.description" = "Предотвращает атаки ботов и MEV во время swap-операций.";
+"purchases.swap_protection.info" = "Защищает от ботов и front-running атак при обмене.";
+"purchases.robbery_protection" = "Защита при ограблении";
+"purchases.robbery_protection.description" = "Защищает ваши средства, если вас вынуждают разблокировать приложение.";
+
+// Advanced Controls
+"purchases.advanced_controls" = "Расширенные настройки";
+"purchases.swap_control" = "Управление обменом";
+"purchases.swap_control.description" = "Расширенные настройки для управления тем, как и где выполняются swap-операции.";
+"purchases.swap_control.info" = "По умолчанию мы выбираем лучшее доступное предложение. С Premium вы можете выбрать другой маршрут.";
+"purchases.priority_support" = "Поддержка Premium";
+"purchases.priority_support.description" = "Прямой доступ к нашей службе поддержки.";
+"purchases.priority_support.info" = "Прямой доступ к приоритетной поддержке от команды Unstoppable.";
+
+// Market Insights
+"purchases.market_insights" = "Аналитика рынка";
+"purchases.token_insights" = "Аналитика";
+"purchases.token_insights.description" = "Расширенная аналитика и данные по токенам.";
+"purchases.token_insights.info" = "Показывает подробные данные о токене - объём, ликвидность и тренды. Помогает принимать более разумные инвестиционные решения.";
+"purchases.advanced_search" = "Расширенный поиск";
+"purchases.advanced_search.description" = "Расширенные фильтры для удобного поиска токенов.";
+"purchases.advanced_search.info" = "Находите токены с помощью фильтров по объёму, сети или сектору. Включает метрики активности на CEX/DEX и листинги.";
+"purchases.trade_signals" = "Сигналы и тренды";
+"purchases.trade_signals.description" = "Практические сигналы для более уверенной торговли.";
+"purchases.trade_signals.info" = "Уведомления в реальном времени о торговых возможностях и рисках.";
+
+"purchase.bottom_sheet.description" = "Одна покупка открывает все функции Premium.";
+
+"purchases.wallet_description.title" = "Надёжная безопасность, высокий уровень конфиденциальности и полностью некастодиальный кошелёк.";
+"purchases.wallet_description.approved" = "Одобрено и проверено:";
+
+"purchases.button.try" = "Попробовать БЕСПЛАТНО";
+"purchases.button.activated" = "Активировано";
+"purchases.button.upgrade" = "Обновить";
+
+"purchase.period.title" = "Выбрать подписку";
+"purchase.period.annually" = "Ежегодно";
+"purchase.period.monthly" = "Ежемесячно";
+"purchase.period.onetime" = "Разовая";
+"purchase.period.onetime.description" = "для пожизненного доступа";
+"purchase.period.save" = "экономия";
+"purchase.period.year" = "год";
+"purchase.period.month" = "месяц";
+"purchase.period.description1" = "Пользуйтесь первые 7 дней БЕСПЛАТНО";
+"purchase.period.description1.1" = "Скидка на первый месяц.";
+"purchase.period.description2" = "Вы можете отменить подписку App Store в любое время.";
+"purchase.lifetime.description" = "-";
+"purchase.agree" = "Оформляя подписку, вы соглашаетесь с %@ и %@.";
+"purchase.agree.terms_of_service" = "Условия использования";
+"purchase.agree.privacy_policy" = "Политика конфиденциальности";
+
+"purchases.period.button.try" = "Получите 7 дней БЕСПЛАТНО";
+"purchases.period.button.subscribe" = "Подписаться";
+"purchases.period.button.buy" = "Купить";
+"purchases.period.button.promo" = "Ввести промокод";
+
+"purchases.promocode.title" = "Введите промокод";
+"purchases.promocode.placeholder" = "";
+"purchases.promocode.button.invalid" = "Неверный промокод";
+"purchases.promocode.button.already_used" = "Промокод уже использован";
+
+"purchases.successful_subscription.title" = "Премиум";
+"purchases.successful_subscription.description" = "Спасибо за подписку!";
+"purchases.successful_subscription.subscribed" = "Наслаждайтесь полным функционалом приложения.";
+"purchases.successful_subscription.button.go_app" = "Перейти в приложение";
+
+// Address Checker
+
+"address_checker.title" = "Проверка адреса";
+"address_checker.recipient_check" = "Проверка получателя";
+"address_checker.recipient_check.description" = "Проверяет адрес получателя на наличие рисков перед отправкой.";
+"address_checker.check_address" = "Проверить адрес";
+"address_checker.check_address.description" = "Позволяет проверить адрес на наличие санкций и в базах черных списков.";
+
+// Check Address
+
+"check_address.sanctions_check" = "Sanction Check";
+"check_address.coin_blacklist_check" = "%@ Blacklist Check";
+"check_address.on_blockchain" = "на %@";
+"check_address.chainalysis.description" = "Chainalysis — это аналитическая платформа для блокчейна, предоставляющая инструменты для отслеживания, расследования и оценки рисков криптовалютных адресов. Помогает выявлять адреса, связанные с санкциями, мошенничеством и другими противоправными действиями.";
+"check_address.hashdit.description" = "HashDit - это платформа безопасности, позволяющая проверять криптовалютные адреса на предмет рисков, включая санкции и наличие в черных списках. Помогает пользователям избегать взаимодействия с потенциально вредоносными или заблокированными адресами.";
+"check_address.coin_blacklist.description" = "Позволяет проверить, занесён ли криптовалютный адрес в чёрный список %@ (%@). Если адрес находится в списке, все связанные с ним токены %@ могут быть заморожены, сделав их недоступными и непереводимыми. Эта проверка помогает избежать взаимодействия с адресами с высоким уровнем риска или ограничениями.";
+
+// Monero
+
+"monero.priority" = "Приоритет отправки";
+"monero.priority.default" = "По умолчанию";
+"monero.priority.low" = "Медленно";
+"monero.priority.medium" = "Средняя";
+"monero.priority.high" = "Быстро";
+
+// MEV Protection
+
+"mev_protection.title" = "MEV";
+"mev_protection.description" = "Включите защиту, чтобы обезопасить свой свап и избежать потери средств из-за ботов.";
+
+// Secure Send Bottom Sheet
+
+"secure_send.bottom_sheet.title" = "Безопасная отправка";
+"secure_send.bottom_sheet.description" = "Выберите проверки безопасности.";
+
+// Add Wallet
+
+"add_wallet.title" = "Добавить кошелёк";
+"add_wallet.new_wallet" = "Новый кошелёк";
+"add_wallet.new_wallet.description" = "Создайте новый кошелёк, чтобы начать, или добавьте ещё один.";
+"add_wallet.existing_wallet" = "Существующий кошелёк";
+"add_wallet.existing_wallet.description" = "Импортируйте кошелёк, если он у вас уже есть, чтобы продолжить его использование.";
+"add_wallet.watch_wallet" = "Кошелёк только для просмотра";
+"add_wallet.watch_wallet.description" = "Просмотр кошелька по адресу без доступа к средствам.";
+
+// New Wallet
+
+"new_wallet.title" = "Новый кошелёк";
+"new_wallet.standard" = "Стандартный";
+"new_wallet.standard.description" = "Кошелёк с фразой восстановления, требующей ручного резервного копирования.";
+"new_wallet.passkey" = "Passkey";
+"new_wallet.passkey.description" = "Кошелёк с фразой восстановления, сохранённой и защищённой вашим устройством и iCloud.";
+"new_wallet.smart_account" = "Smart Account";
+"new_wallet.smart_account.description" = "Кошелёк на основе passkey со спонсированием газа.";
+
+"open_crypto_pay.error.invalid_url" = "Эта платёжная ссылка не распознана.";
+"open_crypto_pay.error.invalid_lnurl" = "Платёжные данные имеют неверный формат.";
+"open_crypto_pay.error.no_supported_method" = "Нет подходящего кошелька для этого продавца.";
+"open_crypto_pay.error.quote_expired" = "Срок котировки истёк. Отсканируйте QR-код повторно.";
+"open_crypto_pay.error.malformed_tx_uri" = "Данные платежа имеют неверный формат.";
+"open_crypto_pay.error.amount_mismatch" = "Сумма отличается от исходной котировки. Пожалуйста, отсканируйте повторно.";
+"open_crypto_pay.error.unsupported_parameter" = "Этот платёж содержит неподдерживаемые параметры и был заблокирован в целях безопасности.";
+"open_crypto_pay.error.chain_mismatch" = "Несоответствие блокчейна в данных платежа.";
+"open_crypto_pay.error.account_changed" = "Активный аккаунт или кошелёк изменился. Пожалуйста, отсканируйте повторно.";
+"open_crypto_pay.error.proof_persist_failed" = "Не удалось сохранить платёж для повторной попытки. Пожалуйста, попробуйте снова.";
+"open_crypto_pay.token_list.description" = "Выберите токен, который хотите использовать для оплаты";
+"open_crypto_pay.merchant.name" = "Продавец";
+"open_crypto_pay.merchant.url" = "URL";
+"open_crypto_pay.expires_in" = "Истекает через";
+"open_crypto_pay.button.expired" = "Котировка истекла";
+"open_crypto_pay.tx_info.merchant" = "Продавец";
+"open_crypto_pay.tx_info.payment_id" = "ID платежа";
+"open_crypto_pay.tx_info.quote_id" = "ID котировки";
+"open_crypto_pay.tx_info.proof_status" = "Статус подтверждения";
+"open_crypto_pay.tx_info.proof_status.submitted" = "Отправлено";
+"open_crypto_pay.tx_info.proof_status.pending" = "В ожидании";
+"open_crypto_pay.tx_info.proof_status.reconciliation" = "Требуется сверка";
+
+"cross_pay.send_to" = "Отправить";
+"cross_pay.select_token" = "Выбрать токен";
+"cross_pay.you_pay" = "Вы платите";
+"cross_pay.you_pay.info" = "Сумма, внесённая для финансирования этого платежа, включая стоимость обмена провайдера и возвращаемый резерв на проскальзывание. Любая неиспользованная часть резерва возвращается в ваш кошелёк.";
+"cross_pay.caution.insufficient_balance %@" = "Для этого платежа необходимо %@ в вашем кошельке, включая комиссии.";
+"cross_pay.error.token_unsupported" = "Токен не поддерживается";
+"cross_pay.error.below_minimum %@" = "Минимальная сумма составляет %@";
+"cross_pay.error.above_maximum %@" = "Максимальная сумма составляет %@";
+"cross_pay.error.no_route" = "Маршрут недоступен";
+"cross_pay.error.provider_suspended" = "Поставщик услуг платежей временно недоступен. Пожалуйста, повторите попытку позже.";
+"cross_pay.error.network" = "Ошибка запроса котировки. Проверьте подключение.";
+"cross_pay.error.commit_failed" = "Не удалось настроить платеж. Пожалуйста, повторите попытку позже.";
+"cross_pay.unavailable" = "Оплата недоступна";
+"cross_pay.you_will_pay" = "Вы заплатите";
+"cross_pay.quoting" = "Расчёт...";
+"cross_pay.info.title" = "CrossPay";
+"cross_pay.info.text %@" = "CrossPay позволяет отправить один актив, оплачивая другим. Ваш %@ автоматически конвертируется в актив, который получает получатель.";
+
+"swap.amount_min" = "(мин.)";
+"swap.amount_max" = "(макс.)";

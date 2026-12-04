@@ -1,0 +1,164 @@
+import MarketKit
+
+extension HsTimePeriod {
+    var statPeriod: StatPeriod {
+        switch self {
+        case .hour24: return .hour24
+        case .day1: return .day1
+        case .week1: return .week1
+        case .week2: return .week2
+        case .month1: return .month1
+        case .month3: return .month3
+        case .month6: return .month6
+        case .year1: return .year1
+        case .year2: return .year2
+        case .year3: return .year3
+        case .year4: return .year4
+        case .year5: return .year5
+        }
+    }
+}
+
+extension MarketEtfViewModel.TimePeriod {
+    var statPeriod: StatPeriod {
+        switch self {
+        case .all: return .all
+        case let .period(timePeriod): return timePeriod.statPeriod
+        }
+    }
+}
+
+extension HsPeriodType {
+    var statPeriod: StatPeriod {
+        switch self {
+        case let .byPeriod(period): return period.statPeriod
+        case let .byCustomPoints(period, _): return period.statPeriod
+        case .byStartTime: return .all
+        }
+    }
+}
+
+extension MarketModule.Tab {
+    var statTab: StatTab {
+        switch self {
+        case .coins: return .coins
+        case .watchlist: return .watchlist
+        }
+    }
+}
+
+extension TransactionTypeFilter {
+    var statTab: StatTab {
+        switch self {
+        case .all: return .all
+        case .incoming: return .incoming
+        case .outgoing: return .outgoing
+        }
+    }
+}
+
+extension MarketGlobalModule.MetricsType {
+    var statPage: StatPage {
+        switch self {
+        case .totalMarketCap: return .globalMetricsMarketCap
+        case .volume24h: return .globalMetricsVolume
+        case .defiCap: return .globalMetricsDefiCap
+        case .tvlInDefi: return .globalMetricsTvlInDefi
+        }
+    }
+}
+
+extension MarketModule.Top {
+    var statMarketTop: StatMarketTop {
+        switch self {
+        case .top100: return .top100
+        case .top200: return .top200
+        case .top300: return .top300
+        case .top500: return .top500
+        case .top1000: return .top1000
+        case .top1500: return .top1500
+        case .top2000: return .top2000
+        case .top2500: return .top2500
+        }
+    }
+}
+
+extension MarketModule.SortBy {
+    var statSortType: StatSortType {
+        switch self {
+        case .highestCap: return .highestCap
+        case .lowestCap: return .lowestCap
+        case .highestVolume: return .highestVolume
+        case .lowestVolume: return .lowestVolume
+        case .gainers: return .topGainers
+        case .losers: return .topLosers
+        }
+    }
+}
+
+extension WatchlistSortBy {
+    var statSortType: StatSortType {
+        switch self {
+        case .manual: return .manual
+        case .highestCap: return .highestCap
+        case .lowestCap: return .lowestCap
+        case .gainers: return .topGainers
+        case .losers: return .topLosers
+        }
+    }
+}
+
+extension MarketModule.SortOrder {
+    var statVolumeSortType: StatSortType {
+        switch self {
+        case .asc: return .lowestVolume
+        case .desc: return .highestVolume
+        }
+    }
+}
+
+extension MarketEtfViewModel.SortBy {
+    var statSortBy: StatSortType {
+        switch self {
+        case .highestAssets: return .highestAssets
+        case .lowestAssets: return .lowestAssets
+        case .inflow: return .inflow
+        case .outflow: return .outflow
+        }
+    }
+}
+
+extension WatchlistTimePeriod {
+    var statPeriod: StatPeriod {
+        switch self {
+        case .hour24: return .hour24
+        case .day1: return .day1
+        case .week1: return .week1
+        case .month1: return .month1
+        case .month3: return .month3
+        }
+    }
+}
+
+extension LinkType {
+    var statPage: StatPage {
+        switch self {
+        case .guide: return .guide
+        case .website: return .externalCoinWebsite
+        case .whitepaper: return .externalCoinWhitePaper
+        case .twitter: return .externalTwitter
+        case .telegram: return .externalTelegram
+        case .reddit: return .externalReddit
+        case .github: return .externalGithub
+        }
+    }
+}
+
+extension MarketVaultsViewModel.SortBy {
+    var statSortType: StatSortType {
+        switch self {
+        case .highestApy: return .highestApy
+        case .highestTvl: return .highestTvl
+        }
+    }
+}
