@@ -13,7 +13,7 @@ on:
 jobs:
   build_ipa:
     name: Build Unsigned IPA (Sideload)
-    runs-on: macos-15
+    runs-on: macos-15-intel
 
     steps:
       - name: Checkout repository
