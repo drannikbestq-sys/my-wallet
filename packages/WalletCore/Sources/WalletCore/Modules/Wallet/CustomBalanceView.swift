@@ -138,7 +138,7 @@ struct CustomBalanceView: View {
                                 right: {
                                     if let custom = viewModel.formattedCustomBalance(for: wallet) {
                                         RightMultiText(
-                                            title: ComponentText(text: custom, colorStyle: .jacob),
+                                            title: ComponentText(text: custom, colorStyle: .yellow),
                                             subtitle: ComponentText(text: "custom", colorStyle: .secondary)
                                         )
                                     } else {
