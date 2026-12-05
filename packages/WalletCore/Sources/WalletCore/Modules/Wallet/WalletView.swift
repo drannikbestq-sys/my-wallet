@@ -115,6 +115,10 @@ struct WalletView: View {
                         viewModel.onTapAmount()
                         HapticGenerator.instance.notification(.feedback(.soft))
                     }
+                    .onLongPressGesture(minimumDuration: 0.6) {
+                        HapticGenerator.instance.notification(.feedback(.soft))
+                        onTapCustomBalance()
+                    }
 
                 ThemeText(secondaryValue, style: .body, colorStyle: .secondary)
                     .onTapGesture {
@@ -257,10 +261,6 @@ struct WalletView: View {
 
             IconButton(icon: "manage", style: .secondary, size: .small) {
                 onTapManage()
-            }
-
-            IconButton(icon: "pen", style: .secondary, size: .small) {
-                onTapCustomBalance()
             }
 
             Spacer()
